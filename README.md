@@ -84,3 +84,5 @@ well under the $20 cap.
 - Architecture doc: `docs/ARCHITECTURE.md`
 - Bug report: `docs/BUG_REPORT.md`
 - Recordings + transcripts: `calls/`
+- Video walkthroughs: `videos/` — [the test suite running real calls](<videos/Automated Voice Bot Testing Real Calls.mp4>)
+  and [debugging a silent call with AI](<videos/How AI Debugged a Phone Call Turn.mp4>)
