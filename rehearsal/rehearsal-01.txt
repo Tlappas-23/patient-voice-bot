@@ -1,0 +1,43 @@
+Call: call-02-scheduling_basic
+Scenario: scheduling_basic
+Date: 2026-08-24 18:45 UTC
+Approx duration: 2:46
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:07] Agent: Hello, if you record your name and reason for calling, I'll see if this person is available.
+[0:08] Patient: Hi, this is Sarah Mitchell. I'm calling to book a routine check-up, ideally a weekday afternoon in the next two weeks.
+[0:15] Agent: What was the people?
+[0:16] Patient: Sarah Mitchell. First name Sarah, last name Mitchell.
+[0:19] Agent: Sorry, can you repeat that?
+[0:20] Patient: Sure. It’s Sarah Mitchell—Sarah for the first name, Mitchell for the last name.
+[0:26] Agent: That's the
+[0:27] Patient: Okay, thanks. I’ll hold for a moment. If it helps, I’m looking for the first available weekday afternoon, ideally after 2pm.
+[0:34] Agent: Okay, this is Sarah Mitchell.
+[0:36] Patient: Yes, that’s right. And I’m hoping to schedule a routine check-up—first available weekday afternoon within the next two weeks, after 2pm if possible.
+[0:47] Agent: Can you repeat that again?
+[0:49] Patient: I’m looking to schedule a routine check-up, first available weekday afternoon within the next two weeks, and I prefer something after 2pm.
+[0:59] Agent: First available weekend.
+[1:01] Patient: Yes, that’s right. First available weekday afternoon within the next two weeks, and if there’s a choice, I’d prefer something after 2pm.
+[1:06] Agent: That's the
+[1:06] Patient: Yes,
+[1:11] Agent: What days would be in the next two weeks?
+[1:12] Patient: Okay, um, a two-week window from today would be through September seventh.
+[1:21] Agent: OK.
+[1:21] Patient: If you’ve got something in that span on a weekday
+[1:24] Agent: Are you looking for an appointment from me?
+[1:25] Patient: Yes, it’s for me, just a routine check-up. If you can, I’d love the first weekday afternoon you have open after 2pm.
+[1:28] Agent: All right.
+[1:29] Patient: Great, thanks. Could you check what the first opening is on a weekday afternoon after 2pm in that window?
+[1:39] Patient: Alright, let me think about that timing with you for a moment.
+[1:39] Patient: Okay, I’ll hold while you check the schedule. If you find something after 2pm, that would be perfect.
+[1:56] Agent: Okay, I feel like you're just jumping from line to line right now and not waiting for me to respond.
+[1:57] Patient: Oh, sorry about that. I didn’t mean to talk over you. I’ll wait. Please go ahead and tell me what you see available.
+[2:08] Agent: I have, let's say, September 5th.
+[2:09] Patient: Okay, is that September fifth in the afternoon, and do you have a time after
+[2:12] Agent: Oh, that's not a weekend, though. That's not a weekday, right?
+[2:14] Patient: That’s fine—I’m actually looking for a weekday, like Monday through Friday, in the afternoon after 2pm. Is September fifth a weekday? If so, what time is the appointment?
+[2:26] Agent: Also, Thanksgiving isn't a weekday.
+[2:28] Patient: Got it, thanks for checking. Could you look for the first weekday afternoon instead, sometime Monday through Friday, and let me know the time if it’s after 2pm?
+[2:42] Agent: September, Friday, September 4th at...
+[2:44] Agent: o'clock.
+[2:46] Patient: Perfect, Friday, September fourth at 4 o’clock works for me. Just to confirm, that’s a routine check-up on Friday, September fourth at 4 o’clock in the afternoon. Thank you so much for your help. Goodbye.

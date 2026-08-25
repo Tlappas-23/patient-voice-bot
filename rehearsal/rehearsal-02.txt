@@ -1,0 +1,10 @@
+Call: call-01-scheduling_basic
+Scenario: scheduling_basic
+Date: 2026-08-24 18:53 UTC
+Approx duration: 0:17
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:04] Agent: Hello?
+[0:05] Patient: Hi, this
+[0:15] Agent: Hello? Hello?
+[0:17] Agent: Who's there?

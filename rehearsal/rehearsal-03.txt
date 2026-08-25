@@ -1,0 +1,38 @@
+Call: call-01-scheduling_basic
+Scenario: scheduling_basic
+Date: 2026-08-24 18:56 UTC
+Approx duration: 2:12
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:07] Agent: Hi, if you record your name and reason for calling, I'll see if this person is available.
+[0:08] Patient: Hi, this is Sarah Mitchell. I’m calling to schedule a routine check-up,
+[0:09] Agent: 그
+[0:10] Patient: Hi, this is Sarah Mitchell. I’m calling to schedule a routine check-up.
+[0:17] Agent: Oh, great.
+[0:20] Agent: 아...
+[0:21] Agent: What works for you.
+[0:23] Patient: I’m looking for the first available weekday afternoon in the next two weeks, ideally after 2 pm if you have it.
+[0:32] Agent: Okay, after 2 p.m.
+[0:35] Agent: Monday through Friday.
+[0:36] Patient: Yes, Monday through Friday works—anything after 2 pm would be great.
+[0:45] Agent: What time would you have?
+[0:46] Patient: The earliest one you have
+[0:53] Agent: What's in two weeks? What's the latest appointment that you can do?
+[0:54] Patient: I can do any afternoon time you have,
+[0:56] Agent: What day?
+[0:57] Patient: Any weekday is fine. Please go with the first available afternoon within the next two weeks.
+[1:07] Agent: First available, let me check.
+[1:08] Patient: Sure, I’ll hold while you check.
+[1:08] Patient: Okay, I’ll hold.
+[1:22] Agent: Okay, let's do September 4th at 3 p.m.
+[1:23] Patient: September 4 at 3 pm works for me. That’s a weekday afternoon and after 2, so that’s perfect. Thank you so much. Goodbye.
+[1:32] Agent: Wait, you're...
+[1:34] Agent: 위
+[1:35] Patient: Oh, sorry—was there anything else you needed from me for that September 4 at 3 pm appointment?
+[1:47] Agent: Yeah, what day is September 4th? What day of the week is that? You tell me.
+[1:50] Patient: September 4 is a Friday. So that would be Friday at 3 pm.
+[1:59] Agent: Can we do the third instead?
+[2:00] Patient: If the third is available, that’s fine with me. Would it also be after 2 pm?
+[2:08] Agent: Yes, it would be a...
+[2:10] Agent: 2 p.m. exactly.
+[2:12] Patient: Alright, let me just confirm the new date and time so we’re on the same page.

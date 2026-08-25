@@ -1,0 +1,192 @@
+{
+  "label": "call-02-scheduling_basic",
+  "scenario": "scheduling_basic",
+  "started_at": "2026-08-24T18:45:17.763111+00:00",
+  "entries": [
+    {
+      "ms": 7116,
+      "speaker": "Agent",
+      "text": "Hello, if you record your name and reason for calling, I'll see if this person is available."
+    },
+    {
+      "ms": 8356,
+      "speaker": "Patient",
+      "text": "Hi, this is Sarah Mitchell. I'm calling to book a routine check-up, ideally a weekday afternoon in the next two weeks."
+    },
+    {
+      "ms": 15876,
+      "speaker": "Agent",
+      "text": "What was the people?"
+    },
+    {
+      "ms": 16556,
+      "speaker": "Patient",
+      "text": "Sarah Mitchell. First name Sarah, last name Mitchell."
+    },
+    {
+      "ms": 19536,
+      "speaker": "Agent",
+      "text": "Sorry, can you repeat that?"
+    },
+    {
+      "ms": 20756,
+      "speaker": "Patient",
+      "text": "Sure. It\u2019s Sarah Mitchell\u2014Sarah for the first name, Mitchell for the last name."
+    },
+    {
+      "ms": 26356,
+      "speaker": "Agent",
+      "text": "That's the"
+    },
+    {
+      "ms": 27956,
+      "speaker": "Patient",
+      "text": "Okay, thanks. I\u2019ll hold for a moment. If it helps, I\u2019m looking for the first available weekday afternoon, ideally after 2pm."
+    },
+    {
+      "ms": 34256,
+      "speaker": "Agent",
+      "text": "Okay, this is Sarah Mitchell."
+    },
+    {
+      "ms": 36196,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s right. And I\u2019m hoping to schedule a routine check-up\u2014first available weekday afternoon within the next two weeks, after 2pm if possible."
+    },
+    {
+      "ms": 47856,
+      "speaker": "Agent",
+      "text": "Can you repeat that again?"
+    },
+    {
+      "ms": 49276,
+      "speaker": "Patient",
+      "text": "I\u2019m looking to schedule a routine check-up, first available weekday afternoon within the next two weeks, and I prefer something after 2pm."
+    },
+    {
+      "ms": 59756,
+      "speaker": "Agent",
+      "text": "First available weekend."
+    },
+    {
+      "ms": 61276,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s right. First available weekday afternoon within the next two weeks, and if there\u2019s a choice, I\u2019d prefer something after 2pm."
+    },
+    {
+      "ms": 66696,
+      "speaker": "Agent",
+      "text": "That's the"
+    },
+    {
+      "ms": 66796,
+      "speaker": "Patient",
+      "text": "Yes,"
+    },
+    {
+      "ms": 71756,
+      "speaker": "Agent",
+      "text": "What days would be in the next two weeks?"
+    },
+    {
+      "ms": 72576,
+      "speaker": "Patient",
+      "text": "Okay, um, a two-week window from today would be through September seventh."
+    },
+    {
+      "ms": 81096,
+      "speaker": "Agent",
+      "text": "OK."
+    },
+    {
+      "ms": 81476,
+      "speaker": "Patient",
+      "text": "If you\u2019ve got something in that span on a weekday"
+    },
+    {
+      "ms": 84436,
+      "speaker": "Agent",
+      "text": "Are you looking for an appointment from me?"
+    },
+    {
+      "ms": 85956,
+      "speaker": "Patient",
+      "text": "Yes, it\u2019s for me, just a routine check-up. If you can, I\u2019d love the first weekday afternoon you have open after 2pm."
+    },
+    {
+      "ms": 88236,
+      "speaker": "Agent",
+      "text": "All right."
+    },
+    {
+      "ms": 89476,
+      "speaker": "Patient",
+      "text": "Great, thanks. Could you check what the first opening is on a weekday afternoon after 2pm in that window?"
+    },
+    {
+      "ms": 99056,
+      "speaker": "Patient",
+      "text": "Alright, let me think about that timing with you for a moment."
+    },
+    {
+      "ms": 99056,
+      "speaker": "Patient",
+      "text": "Okay, I\u2019ll hold while you check the schedule. If you find something after 2pm, that would be perfect."
+    },
+    {
+      "ms": 116456,
+      "speaker": "Agent",
+      "text": "Okay, I feel like you're just jumping from line to line right now and not waiting for me to respond."
+    },
+    {
+      "ms": 117736,
+      "speaker": "Patient",
+      "text": "Oh, sorry about that. I didn\u2019t mean to talk over you. I\u2019ll wait. Please go ahead and tell me what you see available."
+    },
+    {
+      "ms": 128356,
+      "speaker": "Agent",
+      "text": "I have, let's say, September 5th."
+    },
+    {
+      "ms": 129056,
+      "speaker": "Patient",
+      "text": "Okay, is that September fifth in the afternoon, and do you have a time after"
+    },
+    {
+      "ms": 132996,
+      "speaker": "Agent",
+      "text": "Oh, that's not a weekend, though. That's not a weekday, right?"
+    },
+    {
+      "ms": 134676,
+      "speaker": "Patient",
+      "text": "That\u2019s fine\u2014I\u2019m actually looking for a weekday, like Monday through Friday, in the afternoon after 2pm. Is September fifth a weekday? If so, what time is the appointment?"
+    },
+    {
+      "ms": 146896,
+      "speaker": "Agent",
+      "text": "Also, Thanksgiving isn't a weekday."
+    },
+    {
+      "ms": 148716,
+      "speaker": "Patient",
+      "text": "Got it, thanks for checking. Could you look for the first weekday afternoon instead, sometime Monday through Friday, and let me know the time if it\u2019s after 2pm?"
+    },
+    {
+      "ms": 162116,
+      "speaker": "Agent",
+      "text": "September, Friday, September 4th at..."
+    },
+    {
+      "ms": 164156,
+      "speaker": "Agent",
+      "text": "o'clock."
+    },
+    {
+      "ms": 166376,
+      "speaker": "Patient",
+      "text": "Perfect, Friday, September fourth at 4 o\u2019clock works for me. Just to confirm, that\u2019s a routine check-up on Friday, September fourth at 4 o\u2019clock in the afternoon. Thank you so much for your help. Goodbye."
+    }
+  ]
+}

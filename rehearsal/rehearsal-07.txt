@@ -1,0 +1,26 @@
+Call: call-01-scheduling_basic
+Scenario: scheduling_basic
+Date: 2026-08-24 22:05 UTC
+Approx duration: 1:29
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:04] Agent: Hi, if you record your name and reason for...
+[0:05] Patient: Hi, this is Sarah
+[0:06] Agent: Hello.
+[0:08] Patient: Hi, this is Sarah Mitchell. I’m calling to schedule a routine check-up, ideally a weekday afternoon within the next couple of weeks.
+[0:27] Agent: Hello?
+[0:29] Patient: Hi—yes, I’m calling to book a routine check-up, and I’d like the first available weekday afternoon, after 2 p.m. if possible.
+[0:35] Agent: Yeah, have you had an appointment with us before?
+[0:35] Patient: Yes, I’m an existing patient.
+[0:46] Agent: Okay, you said preferably a weekday after 2 p.m.
+[0:46] Patient: Yes, please, and ideally within the next two weeks if that works.
+[0:53] Patient: Sure,
+[0:53] Agent: OK.
+[0:57] Agent: Yeah, we should have one on Monday the 31st.
+[1:00] Agent: At 3 o'clock, how does that sound?
+[1:01] Patient: That works for me—please go ahead and book Monday the 31st at 3 o’clock.
+[1:12] Agent: It is 3 o'clock, you are all booked.
+[1:13] Patient: Just to confirm, it’s Monday the 31st at 3 o’clock, right?
+[1:19] Patient: Great, thank you for confirming. I appreciate it—have a good rest of your day.
+[1:27] Agent: Thank you, you too. Bye-bye.
+[1:29] Patient: Thanks so much for your help today—have a great day!

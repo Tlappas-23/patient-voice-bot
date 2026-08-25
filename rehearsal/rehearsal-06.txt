@@ -1,0 +1,18 @@
+Call: call-01-scheduling_basic
+Scenario: scheduling_basic
+Date: 2026-08-24 22:00 UTC
+Approx duration: 1:02
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:07] Agent: Hi, if you record your name and reason for calling, I'll see if this person is available.
+[0:08] Patient: Hi, this is Sarah Mitchell. I’m calling to schedule a routine check-up, ideally a weekday afternoon in the next couple of weeks.
+[0:13] Patient: Sure, I’ll hold.
+[0:19] Agent: Hello, who is this?
+[0:19] Patient: This is Sarah Mitchell.
+[0:25] Agent: OK.
+[0:27] Patient: I’m looking to book a routine check-up, and I’d like the first available weekday afternoon in the next two weeks, preferably after 2pm.
+[0:48] Agent: All right, after 2 p.m. let me check. We got one on Monday. How's that sound? Next Monday, the 31st of August, at 2 p.m. exactly.
+[0:49] Patient: That works for me. Could you please book me for Monday, August 31st at 2:00 pm?
+[0:58] Agent: Perfect. Let me, uh, write that down.
+[1:01] Agent: Okay, I, uh, booked it.
+[1:02] Patient: Great, I have Monday, August 31st at 2:00 pm booked. Thank you so much, goodbye.

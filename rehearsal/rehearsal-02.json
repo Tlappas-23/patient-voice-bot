@@ -1,0 +1,27 @@
+{
+  "label": "call-01-scheduling_basic",
+  "scenario": "scheduling_basic",
+  "started_at": "2026-08-24T18:53:06.369345+00:00",
+  "entries": [
+    {
+      "ms": 4909,
+      "speaker": "Agent",
+      "text": "Hello?"
+    },
+    {
+      "ms": 5349,
+      "speaker": "Patient",
+      "text": "Hi, this"
+    },
+    {
+      "ms": 15109,
+      "speaker": "Agent",
+      "text": "Hello? Hello?"
+    },
+    {
+      "ms": 17589,
+      "speaker": "Agent",
+      "text": "Who's there?"
+    }
+  ]
+}

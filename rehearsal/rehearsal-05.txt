@@ -1,0 +1,34 @@
+Call: call-01-scheduling_basic
+Scenario: scheduling_basic
+Date: 2026-08-24 21:47 UTC
+Approx duration: 2:21
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:03] Agent: Hi, if you record your name...
+[0:04] Patient: Yes, it’s Sarah Mitchell.
+[0:14] Agent: Hello?
+[0:16] Patient: Hi, I’m calling to book a routine check-up, and I’d like the first available weekday afternoon in the next two weeks, please.
+[0:31] Agent: Okay, let me check first available weekday afternoon. So it's Sunday, right?
+[0:33] Patient: Oh, actually, I’m looking for a weekday afternoon, so not Sunday—do you have something Monday through Friday after 2 pm?
+[0:43] Agent: What's 250 times 10?
+[0:44] Patient: I’m not calling about a calculation—could we go back to the appointment and see what weekday afternoon you have after 2?
+[0:57] Agent: Yeah, we got Monday, Tuesday, and Friday.
+[0:59] Patient: Okay, which of those is the first available within the next two weeks, and what time after 2 pm is it?
+[1:10] Agent: We have Monday, 3 o'clock.
+[1:11] Patient: Okay, could you tell me the exact date for that Monday at 3 o’clock, just so I have it right?
+[1:21] Agent: Coding.
+[1:24] Agent: On the 31st?
+[1:26] Patient: So that would be Monday the 31st at 3 pm—can you confirm that’s booked for my routine check-up?
+[1:31] Agent: The 31st of what?
+[1:32] Patient: Right, um, which month is that for—Monday the 31st?
+[1:39] Agent: Next Monday.
+[1:40] Patient: That would be Monday, August 31st at 3 pm—can you confirm that’s booked for my routine check-up?
+[1:51] Agent: Give me a second, let me enter that in the system.
+[1:53] Patient: Sure, I’ll hold for a moment.
+[1:53] Patient: I’ll stay quiet and wait until you confirm it’s booked.
+[2:04] Agent: Everything is stay quiet. OK, it should be, you should be all set.
+[2:06] Patient: Just to be sure, it’s Monday, August 31st at 3 pm for a routine check-up, right?
+[2:15] Agent: Yes, confirmed.
+[2:16] Patient: Thank you for your help
+[2:20] Agent: Appreciate the time and have a great day.
+[2:21] Patient: Thanks, I’ll make this quick before we wrap up.

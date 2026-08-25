@@ -1,0 +1,147 @@
+{
+  "label": "call-01-scheduling_basic",
+  "scenario": "scheduling_basic",
+  "started_at": "2026-08-24T21:47:11.947178+00:00",
+  "entries": [
+    {
+      "ms": 3614,
+      "speaker": "Agent",
+      "text": "Hi, if you record your name..."
+    },
+    {
+      "ms": 4014,
+      "speaker": "Patient",
+      "text": "Yes, it\u2019s Sarah Mitchell."
+    },
+    {
+      "ms": 14634,
+      "speaker": "Agent",
+      "text": "Hello?"
+    },
+    {
+      "ms": 16214,
+      "speaker": "Patient",
+      "text": "Hi, I\u2019m calling to book a routine check-up, and I\u2019d like the first available weekday afternoon in the next two weeks, please."
+    },
+    {
+      "ms": 31954,
+      "speaker": "Agent",
+      "text": "Okay, let me check first available weekday afternoon. So it's Sunday, right?"
+    },
+    {
+      "ms": 33414,
+      "speaker": "Patient",
+      "text": "Oh, actually, I\u2019m looking for a weekday afternoon, so not Sunday\u2014do you have something Monday through Friday after 2 pm?"
+    },
+    {
+      "ms": 43194,
+      "speaker": "Agent",
+      "text": "What's 250 times 10?"
+    },
+    {
+      "ms": 44614,
+      "speaker": "Patient",
+      "text": "I\u2019m not calling about a calculation\u2014could we go back to the appointment and see what weekday afternoon you have after 2?"
+    },
+    {
+      "ms": 57614,
+      "speaker": "Agent",
+      "text": "Yeah, we got Monday, Tuesday, and Friday."
+    },
+    {
+      "ms": 59314,
+      "speaker": "Patient",
+      "text": "Okay, which of those is the first available within the next two weeks, and what time after 2 pm is it?"
+    },
+    {
+      "ms": 70574,
+      "speaker": "Agent",
+      "text": "We have Monday, 3 o'clock."
+    },
+    {
+      "ms": 71974,
+      "speaker": "Patient",
+      "text": "Okay, could you tell me the exact date for that Monday at 3 o\u2019clock, just so I have it right?"
+    },
+    {
+      "ms": 81274,
+      "speaker": "Agent",
+      "text": "Coding."
+    },
+    {
+      "ms": 84994,
+      "speaker": "Agent",
+      "text": "On the 31st?"
+    },
+    {
+      "ms": 86094,
+      "speaker": "Patient",
+      "text": "So that would be Monday the 31st at 3 pm\u2014can you confirm that\u2019s booked for my routine check-up?"
+    },
+    {
+      "ms": 91974,
+      "speaker": "Agent",
+      "text": "The 31st of what?"
+    },
+    {
+      "ms": 92874,
+      "speaker": "Patient",
+      "text": "Right, um, which month is that for\u2014Monday the 31st?"
+    },
+    {
+      "ms": 99054,
+      "speaker": "Agent",
+      "text": "Next Monday."
+    },
+    {
+      "ms": 100974,
+      "speaker": "Patient",
+      "text": "That would be Monday, August 31st at 3 pm\u2014can you confirm that\u2019s booked for my routine check-up?"
+    },
+    {
+      "ms": 111794,
+      "speaker": "Agent",
+      "text": "Give me a second, let me enter that in the system."
+    },
+    {
+      "ms": 113454,
+      "speaker": "Patient",
+      "text": "Sure, I\u2019ll hold for a moment."
+    },
+    {
+      "ms": 113454,
+      "speaker": "Patient",
+      "text": "I\u2019ll stay quiet and wait until you confirm it\u2019s booked."
+    },
+    {
+      "ms": 124974,
+      "speaker": "Agent",
+      "text": "Everything is stay quiet. OK, it should be, you should be all set."
+    },
+    {
+      "ms": 126674,
+      "speaker": "Patient",
+      "text": "Just to be sure, it\u2019s Monday, August 31st at 3 pm for a routine check-up, right?"
+    },
+    {
+      "ms": 135034,
+      "speaker": "Agent",
+      "text": "Yes, confirmed."
+    },
+    {
+      "ms": 136814,
+      "speaker": "Patient",
+      "text": "Thank you for your help"
+    },
+    {
+      "ms": 140514,
+      "speaker": "Agent",
+      "text": "Appreciate the time and have a great day."
+    },
+    {
+      "ms": 141494,
+      "speaker": "Patient",
+      "text": "Thanks, I\u2019ll make this quick before we wrap up."
+    }
+  ]
+}

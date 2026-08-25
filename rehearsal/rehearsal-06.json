@@ -1,0 +1,67 @@
+{
+  "label": "call-01-scheduling_basic",
+  "scenario": "scheduling_basic",
+  "started_at": "2026-08-24T22:00:35.480820+00:00",
+  "entries": [
+    {
+      "ms": 7219,
+      "speaker": "Agent",
+      "text": "Hi, if you record your name and reason for calling, I'll see if this person is available."
+    },
+    {
+      "ms": 8919,
+      "speaker": "Patient",
+      "text": "Hi, this is Sarah Mitchell. I\u2019m calling to schedule a routine check-up, ideally a weekday afternoon in the next couple of weeks."
+    },
+    {
+      "ms": 13679,
+      "speaker": "Patient",
+      "text": "Sure, I\u2019ll hold."
+    },
+    {
+      "ms": 19599,
+      "speaker": "Agent",
+      "text": "Hello, who is this?"
+    },
+    {
+      "ms": 19719,
+      "speaker": "Patient",
+      "text": "This is Sarah Mitchell."
+    },
+    {
+      "ms": 25959,
+      "speaker": "Agent",
+      "text": "OK."
+    },
+    {
+      "ms": 27719,
+      "speaker": "Patient",
+      "text": "I\u2019m looking to book a routine check-up, and I\u2019d like the first available weekday afternoon in the next two weeks, preferably after 2pm."
+    },
+    {
+      "ms": 48379,
+      "speaker": "Agent",
+      "text": "All right, after 2 p.m. let me check. We got one on Monday. How's that sound? Next Monday, the 31st of August, at 2 p.m. exactly."
+    },
+    {
+      "ms": 49439,
+      "speaker": "Patient",
+      "text": "That works for me. Could you please book me for Monday, August 31st at 2:00 pm?"
+    },
+    {
+      "ms": 58979,
+      "speaker": "Agent",
+      "text": "Perfect. Let me, uh, write that down."
+    },
+    {
+      "ms": 61859,
+      "speaker": "Agent",
+      "text": "Okay, I, uh, booked it."
+    },
+    {
+      "ms": 62999,
+      "speaker": "Patient",
+      "text": "Great, I have Monday, August 31st at 2:00 pm booked. Thank you so much, goodbye."
+    }
+  ]
+}

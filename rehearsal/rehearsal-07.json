@@ -1,0 +1,107 @@
+{
+  "label": "call-01-scheduling_basic",
+  "scenario": "scheduling_basic",
+  "started_at": "2026-08-24T22:05:28.000109+00:00",
+  "entries": [
+    {
+      "ms": 4734,
+      "speaker": "Agent",
+      "text": "Hi, if you record your name and reason for..."
+    },
+    {
+      "ms": 5014,
+      "speaker": "Patient",
+      "text": "Hi, this is Sarah"
+    },
+    {
+      "ms": 6394,
+      "speaker": "Agent",
+      "text": "Hello."
+    },
+    {
+      "ms": 8134,
+      "speaker": "Patient",
+      "text": "Hi, this is Sarah Mitchell. I\u2019m calling to schedule a routine check-up, ideally a weekday afternoon within the next couple of weeks."
+    },
+    {
+      "ms": 27394,
+      "speaker": "Agent",
+      "text": "Hello?"
+    },
+    {
+      "ms": 29754,
+      "speaker": "Patient",
+      "text": "Hi\u2014yes, I\u2019m calling to book a routine check-up, and I\u2019d like the first available weekday afternoon, after 2 p.m. if possible."
+    },
+    {
+      "ms": 35054,
+      "speaker": "Agent",
+      "text": "Yeah, have you had an appointment with us before?"
+    },
+    {
+      "ms": 35674,
+      "speaker": "Patient",
+      "text": "Yes, I\u2019m an existing patient."
+    },
+    {
+      "ms": 46074,
+      "speaker": "Agent",
+      "text": "Okay, you said preferably a weekday after 2 p.m."
+    },
+    {
+      "ms": 46914,
+      "speaker": "Patient",
+      "text": "Yes, please, and ideally within the next two weeks if that works."
+    },
+    {
+      "ms": 53514,
+      "speaker": "Patient",
+      "text": "Sure,"
+    },
+    {
+      "ms": 53554,
+      "speaker": "Agent",
+      "text": "OK."
+    },
+    {
+      "ms": 57934,
+      "speaker": "Agent",
+      "text": "Yeah, we should have one on Monday the 31st."
+    },
+    {
+      "ms": 60554,
+      "speaker": "Agent",
+      "text": "At 3 o'clock, how does that sound?"
+    },
+    {
+      "ms": 61914,
+      "speaker": "Patient",
+      "text": "That works for me\u2014please go ahead and book Monday the 31st at 3 o\u2019clock."
+    },
+    {
+      "ms": 72274,
+      "speaker": "Agent",
+      "text": "It is 3 o'clock, you are all booked."
+    },
+    {
+      "ms": 73174,
+      "speaker": "Patient",
+      "text": "Just to confirm, it\u2019s Monday the 31st at 3 o\u2019clock, right?"
+    },
+    {
+      "ms": 79614,
+      "speaker": "Patient",
+      "text": "Great, thank you for confirming. I appreciate it\u2014have a good rest of your day."
+    },
+    {
+      "ms": 87774,
+      "speaker": "Agent",
+      "text": "Thank you, you too. Bye-bye."
+    },
+    {
+      "ms": 89434,
+      "speaker": "Patient",
+      "text": "Thanks so much for your help today\u2014have a great day!"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "label": "call-01-scheduling_basic",
+  "scenario": "scheduling_basic",
+  "started_at": "2026-08-24T18:56:46.285771+00:00",
+  "entries": [
+    {
+      "ms": 7133,
+      "speaker": "Agent",
+      "text": "Hi, if you record your name and reason for calling, I'll see if this person is available."
+    },
+    {
+      "ms": 8213,
+      "speaker": "Patient",
+      "text": "Hi, this is Sarah Mitchell. I\u2019m calling to schedule a routine check-up,"
+    },
+    {
+      "ms": 9433,
+      "speaker": "Agent",
+      "text": "\uadf8"
+    },
+    {
+      "ms": 10453,
+      "speaker": "Patient",
+      "text": "Hi, this is Sarah Mitchell. I\u2019m calling to schedule a routine check-up."
+    },
+    {
+      "ms": 17953,
+      "speaker": "Agent",
+      "text": "Oh, great."
+    },
+    {
+      "ms": 20033,
+      "speaker": "Agent",
+      "text": "\uc544..."
+    },
+    {
+      "ms": 21593,
+      "speaker": "Agent",
+      "text": "What works for you."
+    },
+    {
+      "ms": 23173,
+      "speaker": "Patient",
+      "text": "I\u2019m looking for the first available weekday afternoon in the next two weeks, ideally after 2 pm if you have it."
+    },
+    {
+      "ms": 32813,
+      "speaker": "Agent",
+      "text": "Okay, after 2 p.m."
+    },
+    {
+      "ms": 35933,
+      "speaker": "Agent",
+      "text": "Monday through Friday."
+    },
+    {
+      "ms": 36673,
+      "speaker": "Patient",
+      "text": "Yes, Monday through Friday works\u2014anything after 2 pm would be great."
+    },
+    {
+      "ms": 45653,
+      "speaker": "Agent",
+      "text": "What time would you have?"
+    },
+    {
+      "ms": 46273,
+      "speaker": "Patient",
+      "text": "The earliest one you have"
+    },
+    {
+      "ms": 53793,
+      "speaker": "Agent",
+      "text": "What's in two weeks? What's the latest appointment that you can do?"
+    },
+    {
+      "ms": 54713,
+      "speaker": "Patient",
+      "text": "I can do any afternoon time you have,"
+    },
+    {
+      "ms": 56513,
+      "speaker": "Agent",
+      "text": "What day?"
+    },
+    {
+      "ms": 57953,
+      "speaker": "Patient",
+      "text": "Any weekday is fine. Please go with the first available afternoon within the next two weeks."
+    },
+    {
+      "ms": 67673,
+      "speaker": "Agent",
+      "text": "First available, let me check."
+    },
+    {
+      "ms": 68593,
+      "speaker": "Patient",
+      "text": "Sure, I\u2019ll hold while you check."
+    },
+    {
+      "ms": 68593,
+      "speaker": "Patient",
+      "text": "Okay, I\u2019ll hold."
+    },
+    {
+      "ms": 82093,
+      "speaker": "Agent",
+      "text": "Okay, let's do September 4th at 3 p.m."
+    },
+    {
+      "ms": 83033,
+      "speaker": "Patient",
+      "text": "September 4 at 3 pm works for me. That\u2019s a weekday afternoon and after 2, so that\u2019s perfect. Thank you so much. Goodbye."
+    },
+    {
+      "ms": 92833,
+      "speaker": "Agent",
+      "text": "Wait, you're..."
+    },
+    {
+      "ms": 94093,
+      "speaker": "Agent",
+      "text": "\uc704"
+    },
+    {
+      "ms": 95533,
+      "speaker": "Patient",
+      "text": "Oh, sorry\u2014was there anything else you needed from me for that September 4 at 3 pm appointment?"
+    },
+    {
+      "ms": 107473,
+      "speaker": "Agent",
+      "text": "Yeah, what day is September 4th? What day of the week is that? You tell me."
+    },
+    {
+      "ms": 110753,
+      "speaker": "Patient",
+      "text": "September 4 is a Friday. So that would be Friday at 3 pm."
+    },
+    {
+      "ms": 119153,
+      "speaker": "Agent",
+      "text": "Can we do the third instead?"
+    },
+    {
+      "ms": 120513,
+      "speaker": "Patient",
+      "text": "If the third is available, that\u2019s fine with me. Would it also be after 2 pm?"
+    },
+    {
+      "ms": 128973,
+      "speaker": "Agent",
+      "text": "Yes, it would be a..."
+    },
+    {
+      "ms": 130833,
+      "speaker": "Agent",
+      "text": "2 p.m. exactly."
+    },
+    {
+      "ms": 132493,
+      "speaker": "Patient",
+      "text": "Alright, let me just confirm the new date and time so we\u2019re on the same page."
+    }
+  ]
+}
