@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# The challenge brief is Pretty Good AI's document — not ours to publish
+*.docx
+~$*.docx
+
+# Personal presenter notes for the Loom recordings
+LOOM_GUIDE.md
+
+# Raw intermediate audio (final OGG/MP3 deliverables in calls/recordings ARE committed)
+calls/raw/
+
+# Rehearsal audio (practice calls to my own phone — transcripts are committed instead)
+rehearsal/*.mp3

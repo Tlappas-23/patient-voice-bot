@@ -1,0 +1,13 @@
+# Lint/format policy for this repo. Line length 100 matches how the code is
+# written; the rule set is standard errors + imports + bugbear + pyupgrade.
+# BLE (blind-except) is deliberately off: the broad catches in main.py /
+# media_bridge.py / analysis.py are top-level error boundaries around live
+# phone calls — a crashed scenario must not take down the suite.
+# target-version stays at the OLDEST Python the README supports (3.11), so
+# pyupgrade never rewrites code into newer-only syntax (it briefly produced
+# PEP 758 `except A, B:` under py314 — a SyntaxError on 3.11-3.13).
+line-length = 100
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "RUF"]

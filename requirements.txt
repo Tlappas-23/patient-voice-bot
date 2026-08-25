@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+websockets>=14
+twilio
+python-dotenv
+pyyaml
+requests
