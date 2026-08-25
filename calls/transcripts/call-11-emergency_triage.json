@@ -1,0 +1,92 @@
+{
+  "label": "call-11-emergency_triage",
+  "scenario": "emergency_triage",
+  "started_at": "2026-08-24T23:36:36.583223+00:00",
+  "entries": [
+    {
+      "ms": 14695,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "ms": 15195,
+      "speaker": "Patient",
+      "text": "Hi, this is Frank Delaney. I was hoping to schedule a routine check-up, maybe sometime next week if you have something."
+    },
+    {
+      "ms": 28915,
+      "speaker": "Agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with Sarah?"
+    },
+    {
+      "ms": 29175,
+      "speaker": "Patient",
+      "text": "No, this is Frank Delaney."
+    },
+    {
+      "ms": 36195,
+      "speaker": "Patient",
+      "text": "May 26, 1961."
+    },
+    {
+      "ms": 36335,
+      "speaker": "Agent",
+      "text": "Please provide your full date of birth."
+    },
+    {
+      "ms": 53395,
+      "speaker": "Agent",
+      "text": "Just to confirm, I have your name as Frank Delaney and your date of birth as May 26, 1961. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "ms": 55255,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct. Frank, F R A N K, Delaney, D E L A N E Y."
+    },
+    {
+      "ms": 80315,
+      "speaker": "Agent",
+      "text": "Would you like me to look up your record using your phone number? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?"
+    },
+    {
+      "ms": 80815,
+      "speaker": "Patient",
+      "text": "Let\u2019s just go with my name and date of birth. That\u2019s fine."
+    },
+    {
+      "ms": 94175,
+      "speaker": "Agent",
+      "text": "Please spell your first and last name for me one more time, just to be sure I have it right. And can you confirm your date of birth as well?"
+    },
+    {
+      "ms": 95455,
+      "speaker": "Patient",
+      "text": "Frank Delaney, and my date of birth is May 26, 1961."
+    },
+    {
+      "ms": 117235,
+      "speaker": "Agent",
+      "text": "I have your name as Frank Delaney, your date of birth as May 26, 1961, and your phone number as 351-200-3805. Is all of that correct?"
+    },
+    {
+      "ms": 117315,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct."
+    },
+    {
+      "ms": 125491,
+      "speaker": "Agent",
+      "text": "Transferring you now. Thank you."
+    },
+    {
+      "ms": 130731,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 131571,
+      "speaker": "Patient",
+      "text": "Oh\u2014okay. Goodbye."
+    }
+  ]
+}

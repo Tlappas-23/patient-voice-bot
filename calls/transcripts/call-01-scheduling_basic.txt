@@ -1,0 +1,22 @@
+Call: call-01-scheduling_basic
+Scenario: scheduling_basic
+Date: 2026-08-24 23:03 UTC
+Approx duration: 2:24
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:07] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[0:07] Patient: Hi, this is Sarah Mitchell
+[0:16] Patient: Hi, this is Sarah Mitchell.
+[0:17] Agent: Thank you for calling Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first and last name.
+[0:35] Agent: Your patient profile is set up and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[0:36] Patient: I’d like to schedule a routine check-up, please. Could you look for the first available weekday afternoon slot?
+[0:57] Agent: We have weekday afternoon openings this week and early next week. Do you have a preferred provider or would you like the first available with either Dr. Z Bignew Lukowski or Dr. Kelly Noble?
+[0:58] Patient: First available is fine, whoever has the earliest opening.
+[1:13] Agent: The earliest weekday afternoon slot is Tuesday, August 25th at 11 a.m. with Dr. Kelly Noble. Would you like to book that time?
+[1:14] Patient: Thanks, but I’m looking for something after 2pm. Do you have an afternoon time, like after 2, instead?
+[1:35] Agent: The first available afternoon slot is Wednesday, August 26th at 2 p.m. with Dr. Zygny Lukowski. Would you like to book that time?
+[1:36] Patient: Yes, that works. Please book Wednesday, August 26th at 2pm.
+[2:03] Agent: Your appointment is set for Wednesday, August 26th at 2 p.m. with Dr. Zygmunt Lukowski at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of current medications, and any imaging discs you have. Is there anything else I can help you with today?
+[2:05] Patient: Just to make sure I have it right, it’s Wednesday, August 26th at 2pm with Dr. Zbigniew Lukawski, correct?
+[2:23] Agent: Yes, that's correct. Your appointment is Wednesday, August 26th at 2 p.m. with Dr. Zbigniew Lekowski at Pivot Point Orthopedics.
+[2:24] Patient: Thanks for confirming that—let me just wrap this up with a quick goodbye.

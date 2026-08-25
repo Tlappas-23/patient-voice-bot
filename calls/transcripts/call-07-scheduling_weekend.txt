@@ -1,0 +1,22 @@
+Call: call-07-scheduling_weekend
+Scenario: scheduling_weekend
+Date: 2026-08-24 23:22 UTC
+Approx duration: 2:08
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:07] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[0:14] Agent: Thanks for calling Pivot Point Orthopedics, part of PrettyGood AI. How may I help you today?
+[0:15] Patient: Hi, this is David Okafor — I’m hoping to schedule an appointment for this Sunday at 10am.
+[0:28] Agent: I see you're calling from the number we'd have on file. Am I speaking with Sarah?
+[0:29] Patient: No, this is David Okafor. I’m an existing patient.
+[0:40] Agent: Please provide your full date of birth.
+[0:40] Patient: July 3, 1979.
+[0:52] Agent: Could you please spell your first and last name for me just to make sure I have it correct?
+[0:54] Patient: David Okafor. First name David — D, A, V, I, D. Last name Okafor — O, K, A, F, O, R.
+[1:24] Agent: Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[1:26] Patient: Let’s stick with my name and date of birth. It’s David Okafor, born July 3, 1979.
+[1:55] Agent: I'm having trouble locating your record in our system. I can connect you to our patient support team, however, I'm a pretty good AI and can do many of the things an operator can. Do you want to give me a try, or would you prefer to speak with someone from the support team?
+[1:56] Patient: Sure, let’s give you a try first. If you can handle it, that’d be great.
+[2:01] Agent: Transferring you now. Thank you.
+[2:06] Agent: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:08] Patient: Oh, okay—thanks anyway. Goodbye.

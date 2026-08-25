@@ -1,0 +1,37 @@
+Call: call-14-interrupting_caller
+Scenario: interrupting_caller
+Date: 2026-08-24 23:45 UTC
+Approx duration: 2:09
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:04] Agent: This call may be recorded for quality and training purposes.
+[0:06] Agent: Para español, oprima el dos.
+[0:09] Agent: Thanks for calling Pivot Point Orthopedics.
+[0:11] Agent: Part of Pretty Good AI.
+[0:13] Agent: How may I help you today?
+[0:15] Patient: Hi, this is Nicole Park. I’m calling between meetings, so I’ll keep it quick. I’d like to book an appointment for Wednesday if you have something available.
+[0:28] Agent: I see you're calling from the number we have on file.
+[0:29] Agent: Am I speaking with Sarah?
+[0:30] Patient: No, this is Nicole Park.
+[0:35] Agent: Please provide your date of birth.
+[0:36] Patient: December ninth, nineteen ninety-four.
+[0:45] Agent: Could you please spell your first and last name to make sure I have it correct?
+[0:48] Patient: Sure. Nicole Park — that's N I C O L E, last name P A R K.
+[1:03] Agent: Would you like to use your phone number to look up your record?
+[1:06] Agent: If so, please provide the number you have on file with us.
+[1:09] Agent: If you're not sure, I can confirm your name and date of birth again.
+[1:11] Agent: Which would you prefer?
+[1:13] Patient: Let’s stick with my name and date of birth, please—I'm not totally sure which number you have on file.
+[1:25] Agent: No problem. Could you please confirm your first and last name and your date of birth one more time?
+[1:26] Agent: To spell it out for me.
+[1:28] Patient: Nicole Park — N I C O L E, P A R K. Date of birth is December ninth, nineteen ninety-four.
+[1:44] Agent: I have your phone number as 351.
+[1:45] Agent: two zero zero
+[1:47] Agent: 3805
+[1:50] Agent: and your date of birth as December 9, 1994?
+[1:51] Agent: Is that correct?
+[1:52] Patient: Yes, that’s correct.
+[2:02] Agent: Okay, if you need now, thank you.
+[2:03] Patient: Sure, I’ll hold.
+[2:07] Agent: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:09] Patient: Oh, okay. Sounds like I got disconnected. I’ll call back when I have another minute.

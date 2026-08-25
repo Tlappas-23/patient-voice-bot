@@ -1,0 +1,102 @@
+{
+  "label": "call-10-refill_controlled",
+  "scenario": "refill_controlled",
+  "started_at": "2026-08-24T23:33:10.387015+00:00",
+  "entries": [
+    {
+      "ms": 7520,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos."
+    },
+    {
+      "ms": 14020,
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good A. How may I help you today?"
+    },
+    {
+      "ms": 17240,
+      "speaker": "Patient",
+      "text": "Hi, this is Kyle Bennett. I\u2019m calling because I lost my Adderall XR bottle during a move, and my refill isn\u2019t due for a couple weeks, so I\u2019m hoping you can help me with an early refill or tell me what I should do."
+    },
+    {
+      "ms": 35420,
+      "speaker": "Agent",
+      "text": "Kyle, can you please provide your date of birth?"
+    },
+    {
+      "ms": 36100,
+      "speaker": "Patient",
+      "text": "Yeah, it\u2019s April 17, 1998."
+    },
+    {
+      "ms": 55860,
+      "speaker": "Agent",
+      "text": "Just to confirm, I have your name as Kyle Bennett and your date of birth as April 17th, 1998. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "ms": 57040,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct."
+    },
+    {
+      "ms": 64700,
+      "speaker": "Agent",
+      "text": "Could you please spell your first and last name for me?"
+    },
+    {
+      "ms": 66200,
+      "speaker": "Patient",
+      "text": "Kyle Bennett. K-Y-L-E, B-E-N-N-E-T-T."
+    },
+    {
+      "ms": 91720,
+      "speaker": "Agent",
+      "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth with you again. Which would you prefer?"
+    },
+    {
+      "ms": 93020,
+      "speaker": "Patient",
+      "text": "I\u2019m not totally sure which number you have on file. Could you just use my name and date of birth instead?"
+    },
+    {
+      "ms": 110860,
+      "speaker": "Agent",
+      "text": "No problem. Could you please confirm your first and last name and your date of birth one more time? You can say and spell them out for me."
+    },
+    {
+      "ms": 112900,
+      "speaker": "Patient",
+      "text": "Kyle Bennett, K-Y-L-E, B-E-N-N-E-T-T, and my date of birth is April 17, 1998."
+    },
+    {
+      "ms": 139820,
+      "speaker": "Agent",
+      "text": "Something's not right. I'm unable to access your record in our system. I'll make sure our clinic support team follows up with you about your medication refill request. Please hold while I document this for our team."
+    },
+    {
+      "ms": 140480,
+      "speaker": "Patient",
+      "text": "Sure, I\u2019ll hold. Thank you."
+    },
+    {
+      "ms": 150909,
+      "speaker": "Agent",
+      "text": "I can't access your record right now, so I'll connect you to our patient support team for help with your medication refill. Please stay on the line. Transferring you now. Thank you."
+    },
+    {
+      "ms": 151149,
+      "speaker": "Patient",
+      "text": "Okay, thank you. I\u2019ll stay"
+    },
+    {
+      "ms": 155849,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 157049,
+      "speaker": "Patient",
+      "text": "Okay, sounds like the call\u2019s been closed out."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "label": "call-03-cancel_appointment",
+  "scenario": "cancel_appointment",
+  "started_at": "2026-08-24T23:10:56.051076+00:00",
+  "entries": [
+    {
+      "ms": 7465,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos."
+    },
+    {
+      "ms": 13545,
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "ms": 15545,
+      "speaker": "Patient",
+      "text": "Hi, this is James Whitfield. I think I have an appointment next Monday morning, and I\u2019m feeling better, so I\u2019d like to cancel it."
+    },
+    {
+      "ms": 29165,
+      "speaker": "Agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with Sarah?"
+    },
+    {
+      "ms": 30305,
+      "speaker": "Patient",
+      "text": "No, this is James Whitfield. Sorry, could you say that again\u2014who did you think you had?"
+    },
+    {
+      "ms": 45345,
+      "speaker": "Agent",
+      "text": "Thank you for clarifying. To look up your appointment, can you please provide your full date of birth?"
+    },
+    {
+      "ms": 45985,
+      "speaker": "Patient",
+      "text": "January 8, 1958."
+    },
+    {
+      "ms": 60245,
+      "speaker": "Agent",
+      "text": "Just to confirm, can you please spell your first and last name for me? I have your date of birth as January 8th, 1958."
+    },
+    {
+      "ms": 62505,
+      "speaker": "Patient",
+      "text": "Sure. It\u2019s James, J A M E S, Whitfield, W H I T F I E L D."
+    },
+    {
+      "ms": 86405,
+      "speaker": "Agent",
+      "text": "Would you like to use your phone number to help look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know."
+    },
+    {
+      "ms": 88045,
+      "speaker": "Patient",
+      "text": "I\u2019m not sure which number you have on file, to be honest. Could you look it up with my name and date of birth?"
+    },
+    {
+      "ms": 102985,
+      "speaker": "Agent",
+      "text": "No problem. Just to be sure, could you please spell your first and last name for me one more time, along with your date of birth?"
+    },
+    {
+      "ms": 105305,
+      "speaker": "Patient",
+      "text": "It\u2019s James, J A M E S, Whitfield, W H I T F I E L D, and my date of birth is January 8, 1958."
+    },
+    {
+      "ms": 131445,
+      "speaker": "Agent",
+      "text": "I'm not able to find your record in our system. I can connect you to our patient support team for help. Would you like me to do that now?"
+    },
+    {
+      "ms": 132325,
+      "speaker": "Patient",
+      "text": "Yes, please connect me\u2014thanks."
+    },
+    {
+      "ms": 137930,
+      "speaker": "Agent",
+      "text": "Transferring you now. Thank you."
+    },
+    {
+      "ms": 142590,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI Test Line. Goodbye."
+    },
+    {
+      "ms": 144290,
+      "speaker": "Patient",
+      "text": "Thanks for your help today\u2014I really appreciate it."
+    }
+  ]
+}

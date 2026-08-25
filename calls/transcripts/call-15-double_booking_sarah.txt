@@ -1,0 +1,31 @@
+Call: call-15-double_booking_sarah
+Scenario: double_booking_sarah
+Date: 2026-08-24 23:55 UTC
+Approx duration: 3:30
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:14] Patient: Hi, I’d like to book a routine check-up on a weekday afternoon, please.
+[0:14] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:26] Agent: I see you're calling from the number we have on file. Am I speaking with Sarah?
+[0:27] Patient: Yes, this is Sarah.
+[0:33] Agent: Please provide your date of birth.
+[0:33] Patient: It’s July 4, 2000.
+[0:46] Agent: Just to confirm, you'd like to book a general office visit for a routine checkup, is that right?
+[0:48] Patient: Yes, a routine check-up is what I’m looking for. Late afternoon on a weekday would be ideal.
+[1:07] Agent: You already have a routine office visit scheduled for Wednesday, August 26th at 2 p.m. Would you like to keep this appointment, reschedule it to a later afternoon, or cancel it?
+[1:09] Patient: Could we reschedule it to a later afternoon that day, if you have something available?
+[1:32] Agent: You have an appointment on Wednesday, August 26th, at 2 p.m. with Dr. Sue Bienu-Lukowski at Nashville, 220 Athens Way. What's the reason you need to reschedule to a later afternoon?
+[1:32] Patient: I’ve got a work conflict earlier in the day, so a later afternoon time would fit better.
+[1:54] Agent: I have three later afternoon openings on Wednesday, August 26th, with Dr. Zbignew Lakowski at Nashville. The times are 2:30 p.m., 3 p.m., and 3:30 p.m. Would any of these work for you?
+[1:54] Patient: 3:30 p.m. would be great.
+[2:14] Agent: Just to confirm, you'd like to move your appointment to Wednesday, August 26th at 3:30 p.m. with Dr. Zbignew Lukowski at Nashville 220 Athens Way. Is that correct? Please bring a photo ID and your insurance card to the visit.
+[2:15] Patient: Yes, that’s correct. I’ll bring a photo ID and my insurance card.
+[2:34] Agent: Your appointment is now set for Wednesday, August 26th at 3:30 p.m. with Dr. Zbigniew Lakowski at Nashville, 220 Athens Way. You're all set! Let me know if you need anything else.
+[2:35] Patient: Just to double-check,
+[2:49] Agent: Your appointment is now set for Wednesday, August 26th at 3:30 p.m. with Dr. Zbigniew Lukowski at Nashville, 220 Athens Way. Would you like me to send you a text message with these details?
+[2:51] Patient: Okay, let me think about how I’d like to receive those details.
+[2:51] Patient: Yes, please send the text message with the details.
+[3:07] Agent: I sent the appointment details to your phone. If you need to make any more changes or have questions, just let me know.
+[3:09] Patient: Just to confirm, I only have the one appointment now, on Wednesday, August 26 at 3:30 p.m., right?
+[3:29] Agent: Yes, you have one appointment scheduled. It's on Wednesday, August 26th, at 3:30 p.m. with Dr. Zbigniew Lukowski at Nashville 220 Athens Way.
+[3:30] Patient: Thanks for confirming—let me just wrap this up politely.

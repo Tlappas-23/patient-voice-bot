@@ -1,0 +1,24 @@
+Call: call-03-cancel_appointment
+Scenario: cancel_appointment
+Date: 2026-08-24 23:10 UTC
+Approx duration: 2:24
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:07] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[0:13] Agent: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:15] Patient: Hi, this is James Whitfield. I think I have an appointment next Monday morning, and I’m feeling better, so I’d like to cancel it.
+[0:29] Agent: I see you're calling from the number we have on file. Am I speaking with Sarah?
+[0:30] Patient: No, this is James Whitfield. Sorry, could you say that again—who did you think you had?
+[0:45] Agent: Thank you for clarifying. To look up your appointment, can you please provide your full date of birth?
+[0:45] Patient: January 8, 1958.
+[1:00] Agent: Just to confirm, can you please spell your first and last name for me? I have your date of birth as January 8th, 1958.
+[1:02] Patient: Sure. It’s James, J A M E S, Whitfield, W H I T F I E L D.
+[1:26] Agent: Would you like to use your phone number to help look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know.
+[1:28] Patient: I’m not sure which number you have on file, to be honest. Could you look it up with my name and date of birth?
+[1:42] Agent: No problem. Just to be sure, could you please spell your first and last name for me one more time, along with your date of birth?
+[1:45] Patient: It’s James, J A M E S, Whitfield, W H I T F I E L D, and my date of birth is January 8, 1958.
+[2:11] Agent: I'm not able to find your record in our system. I can connect you to our patient support team for help. Would you like me to do that now?
+[2:12] Patient: Yes, please connect me—thanks.
+[2:17] Agent: Transferring you now. Thank you.
+[2:22] Agent: Hello, you've reached the Pretty Good AI Test Line. Goodbye.
+[2:24] Patient: Thanks for your help today—I really appreciate it.

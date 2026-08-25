@@ -1,0 +1,77 @@
+{
+  "label": "call-04-refill_request",
+  "scenario": "refill_request",
+  "started_at": "2026-08-24T23:13:55.050529+00:00",
+  "entries": [
+    {
+      "ms": 13903,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "ms": 16083,
+      "speaker": "Patient",
+      "text": "Hi, um, this is Linda Tran. I\u2019m almost out of my blood pressure medication, and I was hoping to get a refill request sent over to my pharmacy."
+    },
+    {
+      "ms": 30783,
+      "speaker": "Agent",
+      "text": "Linda, can you please provide your date of birth?"
+    },
+    {
+      "ms": 31543,
+      "speaker": "Patient",
+      "text": "Yes, it\u2019s September 30, 1964."
+    },
+    {
+      "ms": 48743,
+      "speaker": "Agent",
+      "text": "Just to confirm, I have your name as Linda Tran and your date of birth as September 30th, 1964. Is that correct?"
+    },
+    {
+      "ms": 48883,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct."
+    },
+    {
+      "ms": 65563,
+      "speaker": "Agent",
+      "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please tell me that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?"
+    },
+    {
+      "ms": 66983,
+      "speaker": "Patient",
+      "text": "Let\u2019s just use my name and date of birth again. I\u2019m not totally sure which phone number you have on file."
+    },
+    {
+      "ms": 80703,
+      "speaker": "Agent",
+      "text": "No problem. Could you please spell out your first and last name for me and confirm your date of birth one more time?"
+    },
+    {
+      "ms": 83123,
+      "speaker": "Patient",
+      "text": "First name Linda, L-I-N-D-A. Last name Tran, T-R-A-N. And my date of birth is September 30, 1964."
+    },
+    {
+      "ms": 113855,
+      "speaker": "Agent",
+      "text": "I'm unable to find your record in our system right now. I'll connect you to our patient support team so they can help with your medication refill request. Please stay on the line. Transferring you now. Thank you."
+    },
+    {
+      "ms": 113895,
+      "speaker": "Patient",
+      "text": "Sure, I\u2019ll hold while you transfer"
+    },
+    {
+      "ms": 121315,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 123195,
+      "speaker": "Patient",
+      "text": "Thanks for your time today, I really appreciate it."
+    }
+  ]
+}

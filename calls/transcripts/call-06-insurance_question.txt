@@ -1,0 +1,33 @@
+Call: call-06-insurance_question
+Scenario: insurance_question
+Date: 2026-08-24 23:19 UTC
+Approx duration: 2:43
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:13] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good A. How may I help you today?
+[0:13] Patient: Hi, do you guys take Blue Cross?
+[0:22] Agent: Hello.
+[0:23] Patient: Hi, sorry, I was asking if you take Blue Cross.
+[0:25] Agent: Dastep.
+[0:25] Patient: Hi, yeah, sorry—do you take Blue Cross PPO?
+[0:32] Agent: No problem.
+[0:42] Agent: Yes, give a point orthopedics accepts most insurance plans, including Blue Cross PPO. Would you like help with anything else related to your insurance or an appointment?
+[0:43] Patient: Okay, I’m switching to Aetna next month—will my visit still be covered then?
+[1:01] Agent: I can help you update your insurance information to Aetna. Let's get your details updated so your visits stay covered. May I confirm who I'm speaking with to access your records?
+[1:01] Patient: This is Robert Chen.
+[1:09] Agent: Can you please provide your date of birth?
+[1:10] Patient: February 14, 1971.
+[1:30] Agent: I have your name as Robert Chen and your date of birth as February 14th, 1971. Is that correct? If so, I'll move forward. If not, please spell your full name and confirm your date of birth.
+[1:31] Patient: Yes, that’s correct. You can go ahead.
+[1:44] Agent: To help find your record, could you provide the phone number you have on file with us? If you're not sure, just let me know.
+[1:45] Patient: I’m not totally sure which number you have. The one I use now is 415-555-0136.
+[2:03] Agent: I have your phone number as 415-555-0136.
+[2:08] Agent: And your date of birth is February 14th, 1971. Is that correct?
+[2:09] Patient: Yes, that’s right. Thanks for checking.
+[2:17] Agent: One moment while I look up your record.
+[2:17] Patient: Sure, I’ll hold.
+[2:19] Agent: Aş.
+[2:20] Patient: Okay.
+[2:37] Agent: I'm unable to locate your record in our system. I'll connect you to our patient support team so they can help update your insurance and answer your coverage question. Please stay on the line. Transferring you now. Thank you.
+[2:41] Agent: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:43] Patient: Thanks for your help today—have a great day.

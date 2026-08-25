@@ -1,0 +1,92 @@
+{
+  "label": "call-05-reschedule_existing",
+  "scenario": "reschedule_existing",
+  "started_at": "2026-08-24T23:16:44.153212+00:00",
+  "entries": [
+    {
+      "ms": 7433,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos."
+    },
+    {
+      "ms": 13553,
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "ms": 14353,
+      "speaker": "Patient",
+      "text": "Hi, I need to move my appointment on Thursday."
+    },
+    {
+      "ms": 25153,
+      "speaker": "Agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with Sarah?"
+    },
+    {
+      "ms": 25773,
+      "speaker": "Patient",
+      "text": "This is Maria Delgado, not Sarah."
+    },
+    {
+      "ms": 33753,
+      "speaker": "Agent",
+      "text": "Please provide your full name and date of birth."
+    },
+    {
+      "ms": 35033,
+      "speaker": "Patient",
+      "text": "Maria Delgado, and my date of birth is November 21, 1992."
+    },
+    {
+      "ms": 56273,
+      "speaker": "Agent",
+      "text": "Just to confirm, I have your name as Maria Delgado and your date of birth as November 21, 1992. Is that correct? If so, please spell your first and last name for me."
+    },
+    {
+      "ms": 58513,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct. My first name is Maria, M-A-R-I-A, and my last name is Delgado, D-E-L-G-A-D-O."
+    },
+    {
+      "ms": 87033,
+      "speaker": "Agent",
+      "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure I can confirm your name and date of birth again, let me know how you'd like to proceed."
+    },
+    {
+      "ms": 88193,
+      "speaker": "Patient",
+      "text": "Let\u2019s just use my name and date of birth for the lookup\u2014I\u2019m not totally sure which phone number you have on file."
+    },
+    {
+      "ms": 102553,
+      "speaker": "Agent",
+      "text": "No problem. Could you please spell your first and last name for me one more time and confirm your date of birth?"
+    },
+    {
+      "ms": 105193,
+      "speaker": "Patient",
+      "text": "Sure. First name Maria, M-A-R-I-A. Last name Delgado, D-E-L-G-A-D-O. Date of birth is November 21, 1992."
+    },
+    {
+      "ms": 137952,
+      "speaker": "Agent",
+      "text": "I'm unable to find your record in our system. I can connect you to our patient support team for help. Please stay on the line while I transfer your call. Transferring you now. Thank you."
+    },
+    {
+      "ms": 138052,
+      "speaker": "Patient",
+      "text": "Sure,"
+    },
+    {
+      "ms": 143772,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 144672,
+      "speaker": "Patient",
+      "text": "Oh\u2014okay, then... goodbye."
+    }
+  ]
+}

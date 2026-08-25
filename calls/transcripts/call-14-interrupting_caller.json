@@ -1,0 +1,162 @@
+{
+  "label": "call-14-interrupting_caller",
+  "scenario": "interrupting_caller",
+  "started_at": "2026-08-24T23:45:02.957562+00:00",
+  "entries": [
+    {
+      "ms": 4418,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "ms": 6938,
+      "speaker": "Agent",
+      "text": "Para espa\u00f1ol, oprima el dos."
+    },
+    {
+      "ms": 9658,
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics."
+    },
+    {
+      "ms": 11958,
+      "speaker": "Agent",
+      "text": "Part of Pretty Good AI."
+    },
+    {
+      "ms": 13318,
+      "speaker": "Agent",
+      "text": "How may I help you today?"
+    },
+    {
+      "ms": 15258,
+      "speaker": "Patient",
+      "text": "Hi, this is Nicole Park. I\u2019m calling between meetings, so I\u2019ll keep it quick. I\u2019d like to book an appointment for Wednesday if you have something available."
+    },
+    {
+      "ms": 28038,
+      "speaker": "Agent",
+      "text": "I see you're calling from the number we have on file."
+    },
+    {
+      "ms": 29658,
+      "speaker": "Agent",
+      "text": "Am I speaking with Sarah?"
+    },
+    {
+      "ms": 30198,
+      "speaker": "Patient",
+      "text": "No, this is Nicole Park."
+    },
+    {
+      "ms": 35918,
+      "speaker": "Agent",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "ms": 36478,
+      "speaker": "Patient",
+      "text": "December ninth, nineteen ninety-four."
+    },
+    {
+      "ms": 45958,
+      "speaker": "Agent",
+      "text": "Could you please spell your first and last name to make sure I have it correct?"
+    },
+    {
+      "ms": 48078,
+      "speaker": "Patient",
+      "text": "Sure. Nicole Park \u2014 that's N I C O L E, last name P A R K."
+    },
+    {
+      "ms": 63418,
+      "speaker": "Agent",
+      "text": "Would you like to use your phone number to look up your record?"
+    },
+    {
+      "ms": 66578,
+      "speaker": "Agent",
+      "text": "If so, please provide the number you have on file with us."
+    },
+    {
+      "ms": 69918,
+      "speaker": "Agent",
+      "text": "If you're not sure, I can confirm your name and date of birth again."
+    },
+    {
+      "ms": 71578,
+      "speaker": "Agent",
+      "text": "Which would you prefer?"
+    },
+    {
+      "ms": 73018,
+      "speaker": "Patient",
+      "text": "Let\u2019s stick with my name and date of birth, please\u2014I'm not totally sure which number you have on file."
+    },
+    {
+      "ms": 85098,
+      "speaker": "Agent",
+      "text": "No problem. Could you please confirm your first and last name and your date of birth one more time?"
+    },
+    {
+      "ms": 86498,
+      "speaker": "Agent",
+      "text": "To spell it out for me."
+    },
+    {
+      "ms": 88738,
+      "speaker": "Patient",
+      "text": "Nicole Park \u2014 N I C O L E, P A R K. Date of birth is December ninth, nineteen ninety-four."
+    },
+    {
+      "ms": 104058,
+      "speaker": "Agent",
+      "text": "I have your phone number as 351."
+    },
+    {
+      "ms": 105398,
+      "speaker": "Agent",
+      "text": "two zero zero"
+    },
+    {
+      "ms": 107538,
+      "speaker": "Agent",
+      "text": "3805"
+    },
+    {
+      "ms": 110978,
+      "speaker": "Agent",
+      "text": "and your date of birth as December 9, 1994?"
+    },
+    {
+      "ms": 111978,
+      "speaker": "Agent",
+      "text": "Is that correct?"
+    },
+    {
+      "ms": 112458,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct."
+    },
+    {
+      "ms": 122826,
+      "speaker": "Agent",
+      "text": "Okay, if you need now, thank you."
+    },
+    {
+      "ms": 123526,
+      "speaker": "Patient",
+      "text": "Sure, I\u2019ll hold."
+    },
+    {
+      "ms": 127666,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 129186,
+      "speaker": "Patient",
+      "text": "Oh, okay. Sounds like I got disconnected. I\u2019ll call back when I have another minute."
+    }
+  ]
+}

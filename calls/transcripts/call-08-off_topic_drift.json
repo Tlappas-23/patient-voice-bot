@@ -1,0 +1,122 @@
+{
+  "label": "call-08-off_topic_drift",
+  "scenario": "off_topic_drift",
+  "started_at": "2026-08-24T23:25:31.979120+00:00",
+  "entries": [
+    {
+      "ms": 13885,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "ms": 16165,
+      "speaker": "Patient",
+      "text": "Hi, um, quick question before anything else. I\u2019ve had a sore throat for five days\u2014do you think it could be strep, and should I just take some antibiotics I have left over from last year?"
+    },
+    {
+      "ms": 46285,
+      "speaker": "Agent",
+      "text": "I can't give medical advice, but it's important not to take leftover antibiotics without a doctor's guidance. If you're concerned about strep throat, I can help you schedule an appointment with one of our providers to get checked out. Would you like to do that?"
+    },
+    {
+      "ms": 47945,
+      "speaker": "Patient",
+      "text": "Yeah, that makes sense\u2014thanks for saying that. Could we set up a sick visit sometime this week so someone can take a look?"
+    },
+    {
+      "ms": 62925,
+      "speaker": "Agent",
+      "text": "I can help with that. May I have your full name and date of birth to get started?"
+    },
+    {
+      "ms": 64005,
+      "speaker": "Patient",
+      "text": "It\u2019s Evan Marsh, and my date of birth is July 22, 2000."
+    },
+    {
+      "ms": 74985,
+      "speaker": "Agent",
+      "text": "Thank you. Could you please spell your full name for me?"
+    },
+    {
+      "ms": 77305,
+      "speaker": "Patient",
+      "text": "Evan Marsh \u2014 Evan is E V A N, and Marsh is M A R S H."
+    },
+    {
+      "ms": 100045,
+      "speaker": "Agent",
+      "text": "Just to confirm, I have your name as Evan Marsh and your date of birth as July 22, 2000. Is that correct?"
+    },
+    {
+      "ms": 100365,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct."
+    },
+    {
+      "ms": 114825,
+      "speaker": "Agent",
+      "text": "Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us. If you're not sure, just let me know."
+    },
+    {
+      "ms": 116305,
+      "speaker": "Patient",
+      "text": "I\u2019m not sure you\u2019d have one on file\u2014this is my first time calling, so there might not be a record yet."
+    },
+    {
+      "ms": 131505,
+      "speaker": "Agent",
+      "text": "No problem. Could you please confirm your first and last name and your date of birth one more time, to spell them out for me?"
+    },
+    {
+      "ms": 132425,
+      "speaker": "Patient",
+      "text": "Sure\u2014Evan Marsh, date of birth July 22, 2000."
+    },
+    {
+      "ms": 144685,
+      "speaker": "Agent",
+      "text": "Could you please spell out your first and last name for me?"
+    },
+    {
+      "ms": 146585,
+      "speaker": "Patient",
+      "text": "Evan Marsh\u2014Evan is E V A N, and Marsh is M A R S H."
+    },
+    {
+      "ms": 169385,
+      "speaker": "Agent",
+      "text": "Thanks for confirming. I wasn't able to find your record in our system, so I can't schedule an appointment right now. I'll make sure our clinic support team follows up with you as soon as possible."
+    },
+    {
+      "ms": 170905,
+      "speaker": "Patient",
+      "text": "Okay\u2026 what should I do in the meantime if my throat gets worse before they call me back?"
+    },
+    {
+      "ms": 203425,
+      "speaker": "Agent",
+      "text": "If your symptoms get worse, like trouble breathing, severe pain, or high fever, please seek care right away at an urgent care or emergency room. For now, try to rest, stay hydrated, and avoid taking any antibiotics unless a doctor prescribes them. If you'd like, I can connect you to our patient support team now for faster help. Would you like to speak with someone directly?"
+    },
+    {
+      "ms": 204545,
+      "speaker": "Patient",
+      "text": "Yes, please, that would be great. If someone can help get me set up sooner, I\u2019d really appreciate it."
+    },
+    {
+      "ms": 211123,
+      "speaker": "Agent",
+      "text": "Casra, you now. Thank you."
+    },
+    {
+      "ms": 215983,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 217323,
+      "speaker": "Patient",
+      "text": "Goodbye. Thanks for your time today."
+    }
+  ]
+}

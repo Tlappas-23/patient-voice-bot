@@ -1,0 +1,23 @@
+Call: call-05-reschedule_existing
+Scenario: reschedule_existing
+Date: 2026-08-24 23:16 UTC
+Approx duration: 2:24
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:07] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[0:13] Agent: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:14] Patient: Hi, I need to move my appointment on Thursday.
+[0:25] Agent: I see you're calling from the number we have on file. Am I speaking with Sarah?
+[0:25] Patient: This is Maria Delgado, not Sarah.
+[0:33] Agent: Please provide your full name and date of birth.
+[0:35] Patient: Maria Delgado, and my date of birth is November 21, 1992.
+[0:56] Agent: Just to confirm, I have your name as Maria Delgado and your date of birth as November 21, 1992. Is that correct? If so, please spell your first and last name for me.
+[0:58] Patient: Yes, that’s correct. My first name is Maria, M-A-R-I-A, and my last name is Delgado, D-E-L-G-A-D-O.
+[1:27] Agent: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure I can confirm your name and date of birth again, let me know how you'd like to proceed.
+[1:28] Patient: Let’s just use my name and date of birth for the lookup—I’m not totally sure which phone number you have on file.
+[1:42] Agent: No problem. Could you please spell your first and last name for me one more time and confirm your date of birth?
+[1:45] Patient: Sure. First name Maria, M-A-R-I-A. Last name Delgado, D-E-L-G-A-D-O. Date of birth is November 21, 1992.
+[2:17] Agent: I'm unable to find your record in our system. I can connect you to our patient support team for help. Please stay on the line while I transfer your call. Transferring you now. Thank you.
+[2:18] Patient: Sure,
+[2:23] Agent: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:24] Patient: Oh—okay, then... goodbye.

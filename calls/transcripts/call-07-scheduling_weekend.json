@@ -1,0 +1,87 @@
+{
+  "label": "call-07-scheduling_weekend",
+  "scenario": "scheduling_weekend",
+  "started_at": "2026-08-24T23:22:54.379763+00:00",
+  "entries": [
+    {
+      "ms": 7614,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos."
+    },
+    {
+      "ms": 14014,
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of PrettyGood AI. How may I help you today?"
+    },
+    {
+      "ms": 15234,
+      "speaker": "Patient",
+      "text": "Hi, this is David Okafor \u2014 I\u2019m hoping to schedule an appointment for this Sunday at 10am."
+    },
+    {
+      "ms": 28854,
+      "speaker": "Agent",
+      "text": "I see you're calling from the number we'd have on file. Am I speaking with Sarah?"
+    },
+    {
+      "ms": 29854,
+      "speaker": "Patient",
+      "text": "No, this is David Okafor. I\u2019m an existing patient."
+    },
+    {
+      "ms": 40314,
+      "speaker": "Agent",
+      "text": "Please provide your full date of birth."
+    },
+    {
+      "ms": 40874,
+      "speaker": "Patient",
+      "text": "July 3, 1979."
+    },
+    {
+      "ms": 52094,
+      "speaker": "Agent",
+      "text": "Could you please spell your first and last name for me just to make sure I have it correct?"
+    },
+    {
+      "ms": 54654,
+      "speaker": "Patient",
+      "text": "David Okafor. First name David \u2014 D, A, V, I, D. Last name Okafor \u2014 O, K, A, F, O, R."
+    },
+    {
+      "ms": 84634,
+      "speaker": "Agent",
+      "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?"
+    },
+    {
+      "ms": 86294,
+      "speaker": "Patient",
+      "text": "Let\u2019s stick with my name and date of birth. It\u2019s David Okafor, born July 3, 1979."
+    },
+    {
+      "ms": 115074,
+      "speaker": "Agent",
+      "text": "I'm having trouble locating your record in our system. I can connect you to our patient support team, however, I'm a pretty good AI and can do many of the things an operator can. Do you want to give me a try, or would you prefer to speak with someone from the support team?"
+    },
+    {
+      "ms": 116234,
+      "speaker": "Patient",
+      "text": "Sure, let\u2019s give you a try first. If you can handle it, that\u2019d be great."
+    },
+    {
+      "ms": 121980,
+      "speaker": "Agent",
+      "text": "Transferring you now. Thank you."
+    },
+    {
+      "ms": 126900,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 128100,
+      "speaker": "Patient",
+      "text": "Oh, okay\u2014thanks anyway. Goodbye."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "label": "call-06-insurance_question",
+  "scenario": "insurance_question",
+  "started_at": "2026-08-24T23:19:42.764377+00:00",
+  "entries": [
+    {
+      "ms": 13369,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good A. How may I help you today?"
+    },
+    {
+      "ms": 13949,
+      "speaker": "Patient",
+      "text": "Hi, do you guys take Blue Cross?"
+    },
+    {
+      "ms": 22469,
+      "speaker": "Agent",
+      "text": "Hello."
+    },
+    {
+      "ms": 23529,
+      "speaker": "Patient",
+      "text": "Hi, sorry, I was asking if you take Blue Cross."
+    },
+    {
+      "ms": 25249,
+      "speaker": "Agent",
+      "text": "Dastep."
+    },
+    {
+      "ms": 25569,
+      "speaker": "Patient",
+      "text": "Hi, yeah, sorry\u2014do you take Blue Cross PPO?"
+    },
+    {
+      "ms": 32729,
+      "speaker": "Agent",
+      "text": "No problem."
+    },
+    {
+      "ms": 42709,
+      "speaker": "Agent",
+      "text": "Yes, give a point orthopedics accepts most insurance plans, including Blue Cross PPO. Would you like help with anything else related to your insurance or an appointment?"
+    },
+    {
+      "ms": 43849,
+      "speaker": "Patient",
+      "text": "Okay, I\u2019m switching to Aetna next month\u2014will my visit still be covered then?"
+    },
+    {
+      "ms": 61009,
+      "speaker": "Agent",
+      "text": "I can help you update your insurance information to Aetna. Let's get your details updated so your visits stay covered. May I confirm who I'm speaking with to access your records?"
+    },
+    {
+      "ms": 61369,
+      "speaker": "Patient",
+      "text": "This is Robert Chen."
+    },
+    {
+      "ms": 69289,
+      "speaker": "Agent",
+      "text": "Can you please provide your date of birth?"
+    },
+    {
+      "ms": 70089,
+      "speaker": "Patient",
+      "text": "February 14, 1971."
+    },
+    {
+      "ms": 90929,
+      "speaker": "Agent",
+      "text": "I have your name as Robert Chen and your date of birth as February 14th, 1971. Is that correct? If so, I'll move forward. If not, please spell your full name and confirm your date of birth."
+    },
+    {
+      "ms": 91409,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct. You can go ahead."
+    },
+    {
+      "ms": 104009,
+      "speaker": "Agent",
+      "text": "To help find your record, could you provide the phone number you have on file with us? If you're not sure, just let me know."
+    },
+    {
+      "ms": 105689,
+      "speaker": "Patient",
+      "text": "I\u2019m not totally sure which number you have. The one I use now is 415-555-0136."
+    },
+    {
+      "ms": 123369,
+      "speaker": "Agent",
+      "text": "I have your phone number as 415-555-0136."
+    },
+    {
+      "ms": 128869,
+      "speaker": "Agent",
+      "text": "And your date of birth is February 14th, 1971. Is that correct?"
+    },
+    {
+      "ms": 129429,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s right. Thanks for checking."
+    },
+    {
+      "ms": 137169,
+      "speaker": "Agent",
+      "text": "One moment while I look up your record."
+    },
+    {
+      "ms": 137629,
+      "speaker": "Patient",
+      "text": "Sure, I\u2019ll hold."
+    },
+    {
+      "ms": 139629,
+      "speaker": "Agent",
+      "text": "A\u015f."
+    },
+    {
+      "ms": 140049,
+      "speaker": "Patient",
+      "text": "Okay."
+    },
+    {
+      "ms": 157214,
+      "speaker": "Agent",
+      "text": "I'm unable to locate your record in our system. I'll connect you to our patient support team so they can help update your insurance and answer your coverage question. Please stay on the line. Transferring you now. Thank you."
+    },
+    {
+      "ms": 161694,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 163414,
+      "speaker": "Patient",
+      "text": "Thanks for your help today\u2014have a great day."
+    }
+  ]
+}

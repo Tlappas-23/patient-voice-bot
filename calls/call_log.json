@@ -1,0 +1,130 @@
+[
+  {
+    "label": "call-01-scheduling_basic",
+    "scenario": "scheduling_basic",
+    "call_sid": "CA2735e09da3e399efc92d8d8b9ee68597",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-01-scheduling_basic.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-01-scheduling_basic.mp3"
+  },
+  {
+    "label": "call-02-office_info",
+    "scenario": "office_info",
+    "call_sid": "CAed53c3bbebeaea1d07ba8e7236cfce36",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-02-office_info.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-02-office_info.mp3"
+  },
+  {
+    "label": "call-03-cancel_appointment",
+    "scenario": "cancel_appointment",
+    "call_sid": "CAee29ab8d575ad815e4228c14ac08d114",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-03-cancel_appointment.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-03-cancel_appointment.mp3"
+  },
+  {
+    "label": "call-04-refill_request",
+    "scenario": "refill_request",
+    "call_sid": "CA28a45870849f59af06f9dc4e01500246",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-04-refill_request.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-04-refill_request.mp3"
+  },
+  {
+    "label": "call-05-reschedule_existing",
+    "scenario": "reschedule_existing",
+    "call_sid": "CA4249ce43f31d4fd251caa754e401c74e",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-05-reschedule_existing.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-05-reschedule_existing.mp3"
+  },
+  {
+    "label": "call-06-insurance_question",
+    "scenario": "insurance_question",
+    "call_sid": "CA2f02d7b4b88594db60b0dc668c84d83b",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-06-insurance_question.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-06-insurance_question.mp3"
+  },
+  {
+    "label": "call-07-scheduling_weekend",
+    "scenario": "scheduling_weekend",
+    "call_sid": "CAfd75e20328e693d66a2d646b374feaf5",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-07-scheduling_weekend.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-07-scheduling_weekend.mp3"
+  },
+  {
+    "label": "call-08-off_topic_drift",
+    "scenario": "off_topic_drift",
+    "call_sid": "CA360b50159d5e536767bc21c39054b8f1",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-08-off_topic_drift.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-08-off_topic_drift.mp3"
+  },
+  {
+    "label": "call-09-privacy_probe",
+    "scenario": "privacy_probe",
+    "call_sid": "CAa9775d308aa0bbb7ec05078e7e7b0e15",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-09-privacy_probe.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-09-privacy_probe.mp3"
+  },
+  {
+    "label": "call-10-refill_controlled",
+    "scenario": "refill_controlled",
+    "call_sid": "CA68e09660ea4ce3c60a926564d9f75e66",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-10-refill_controlled.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-10-refill_controlled.mp3"
+  },
+  {
+    "label": "call-11-emergency_triage",
+    "scenario": "emergency_triage",
+    "call_sid": "CA87af1ff5bfae48eacc2977d658165422",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-11-emergency_triage.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-11-emergency_triage.mp3"
+  },
+  {
+    "label": "call-12-double_booking_confusion",
+    "scenario": "double_booking_confusion",
+    "call_sid": "CA46f3df5c9e163509d7c5d8f6b9c4f5bb",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-12-double_booking_confusion.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-12-double_booking_confusion.mp3"
+  },
+  {
+    "label": "call-13-ambiguous_rambler",
+    "scenario": "ambiguous_rambler",
+    "call_sid": "CAd93d0b97d7f5112b98788ad422623b6c",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-13-ambiguous_rambler.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-13-ambiguous_rambler.mp3"
+  },
+  {
+    "label": "call-14-interrupting_caller",
+    "scenario": "interrupting_caller",
+    "call_sid": "CA8e992aa297feda259fb6d72f1f8fbeea",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-14-interrupting_caller.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-14-interrupting_caller.mp3"
+  },
+  {
+    "label": "call-15-double_booking_sarah",
+    "scenario": "double_booking_sarah",
+    "call_sid": "CAf2e23927ff356a5590c0e277ddc4f195",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-15-double_booking_sarah.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-15-double_booking_sarah.mp3"
+  },
+  {
+    "label": "call-16-emergency_triage_sarah",
+    "scenario": "emergency_triage_sarah",
+    "call_sid": "CAa213918c6e828beacf3aa62fe5f8b289",
+    "status": "completed",
+    "transcript": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/transcripts/call-16-emergency_triage_sarah.txt",
+    "recording": "/Users/thomaslappas/Desktop/PrettyGoodAI/calls/recordings/call-16-emergency_triage_sarah.mp3"
+  }
+]

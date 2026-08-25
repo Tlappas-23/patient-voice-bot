@@ -1,0 +1,19 @@
+Call: call-12-double_booking_confusion
+Scenario: double_booking_confusion
+Date: 2026-08-24 23:39 UTC
+Approx duration: 1:59
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:13] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:16] Patient: Hi, um, I need to schedule a sick visit for this week. One second, buddy—sorry, my toddler is climbing on me. I’m feeling pretty uncomfortable and wanted to get checked out.
+[0:34] Agent: No problem. Can I have your full name and date of birth?
+[0:35] Patient: Yeah, it’s Tom Garrity, and my date of birth is March third, 1983.
+[0:56] Agent: Just to confirm, I have your name as Tom Garrity and your date of birth as March 3, 1983. Is that correct? If so, could you please spell your first and last name for me?
+[0:58] Patient: Yes, that’s correct. It’s Tom Garrity—Tom, T-O-M, and Garrity, G-A-R-R-I-T-Y.
+[1:29] Agent: I have your name as Tom Garrity, spelled T-O-M G-A-R-R-I-T-Y, and your date of birth is March 3, 1983. I have your phone number as 351-200-3805. Is all of that correct?
+[1:31] Patient: Yes, that looks right to me. Sorry, one second—buddy, not the lamp—okay, yeah, everything you read back is correct.
+[1:51] Agent: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request.
+[1:52] Agent: Pressuring you now, thank you.
+[1:53] Patient: Okay, thanks
+[1:57] Agent: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[1:59] Patient: Goodbye, then. Thanks anyway.

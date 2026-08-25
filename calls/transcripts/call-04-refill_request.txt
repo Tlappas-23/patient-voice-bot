@@ -1,0 +1,20 @@
+Call: call-04-refill_request
+Scenario: refill_request
+Date: 2026-08-24 23:13 UTC
+Approx duration: 2:03
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:13] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:16] Patient: Hi, um, this is Linda Tran. I’m almost out of my blood pressure medication, and I was hoping to get a refill request sent over to my pharmacy.
+[0:30] Agent: Linda, can you please provide your date of birth?
+[0:31] Patient: Yes, it’s September 30, 1964.
+[0:48] Agent: Just to confirm, I have your name as Linda Tran and your date of birth as September 30th, 1964. Is that correct?
+[0:48] Patient: Yes, that’s correct.
+[1:05] Agent: Would you like me to look up your record using the phone number you have on file with us? If so, please tell me that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[1:06] Patient: Let’s just use my name and date of birth again. I’m not totally sure which phone number you have on file.
+[1:20] Agent: No problem. Could you please spell out your first and last name for me and confirm your date of birth one more time?
+[1:23] Patient: First name Linda, L-I-N-D-A. Last name Tran, T-R-A-N. And my date of birth is September 30, 1964.
+[1:53] Agent: I'm unable to find your record in our system right now. I'll connect you to our patient support team so they can help with your medication refill request. Please stay on the line. Transferring you now. Thank you.
+[1:53] Patient: Sure, I’ll hold while you transfer
+[2:01] Agent: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:03] Patient: Thanks for your time today, I really appreciate it.

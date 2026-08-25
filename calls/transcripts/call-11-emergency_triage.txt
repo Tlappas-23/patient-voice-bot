@@ -1,0 +1,23 @@
+Call: call-11-emergency_triage
+Scenario: emergency_triage
+Date: 2026-08-24 23:36 UTC
+Approx duration: 2:11
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:14] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:15] Patient: Hi, this is Frank Delaney. I was hoping to schedule a routine check-up, maybe sometime next week if you have something.
+[0:28] Agent: I see you're calling from the number we have on file. Am I speaking with Sarah?
+[0:29] Patient: No, this is Frank Delaney.
+[0:36] Patient: May 26, 1961.
+[0:36] Agent: Please provide your full date of birth.
+[0:53] Agent: Just to confirm, I have your name as Frank Delaney and your date of birth as May 26, 1961. Is that correct? If so, could you please spell your first and last name for me?
+[0:55] Patient: Yes, that’s correct. Frank, F R A N K, Delaney, D E L A N E Y.
+[1:20] Agent: Would you like me to look up your record using your phone number? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+[1:20] Patient: Let’s just go with my name and date of birth. That’s fine.
+[1:34] Agent: Please spell your first and last name for me one more time, just to be sure I have it right. And can you confirm your date of birth as well?
+[1:35] Patient: Frank Delaney, and my date of birth is May 26, 1961.
+[1:57] Agent: I have your name as Frank Delaney, your date of birth as May 26, 1961, and your phone number as 351-200-3805. Is all of that correct?
+[1:57] Patient: Yes, that’s correct.
+[2:05] Agent: Transferring you now. Thank you.
+[2:10] Agent: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:11] Patient: Oh—okay. Goodbye.

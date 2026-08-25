@@ -1,0 +1,107 @@
+{
+  "label": "call-02-office_info",
+  "scenario": "office_info",
+  "started_at": "2026-08-24T23:06:53.161513+00:00",
+  "entries": [
+    {
+      "ms": 13724,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "ms": 14964,
+      "speaker": "Patient",
+      "text": "Hi, this is Angela Brooks. I just moved nearby and I\u2019m comparing practices. Could you tell me your office hours?"
+    },
+    {
+      "ms": 29924,
+      "speaker": "Agent",
+      "text": "I need to confirm your identity before sharing details. Can you please provide your date of birth?"
+    },
+    {
+      "ms": 30524,
+      "speaker": "Patient",
+      "text": "Yes, it\u2019s June 5, 1990."
+    },
+    {
+      "ms": 48204,
+      "speaker": "Agent",
+      "text": "You have to confirm, I have your name as Angela Brooks and your date of birth as June 5th, 1990. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "ms": 50764,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct. My first name is Angela, A N G E L A, and my last name is Brooks, B R O O K S."
+    },
+    {
+      "ms": 74424,
+      "speaker": "Agent",
+      "text": "Would you like me to look up your record using your phone number on file? If so, please provide the number you have listed with us. If you're not sure, just confirm your full name and date of birth for me one more time."
+    },
+    {
+      "ms": 76384,
+      "speaker": "Patient",
+      "text": "I\u2019m not sure what number you have on file. My full name is Angela Brooks, and my date of birth is June 5, 1990."
+    },
+    {
+      "ms": 113724,
+      "speaker": "Agent",
+      "text": "Thanks for confirming. I was unable to find your record in our system. You're welcome to schedule as a new patient if you haven't visited us before. Our office hours are Monday, Tuesday, and Thursday from 9 a.m. to 4 p.m.; Wednesday, from 12 p.m. to 7 p.m.; Friday, from 9 a.m. to 12 p.m. Is there anything else you'd like to know about our clinic or services?"
+    },
+    {
+      "ms": 113984,
+      "speaker": "Patient",
+      "text": "Yes, could you give me your address so I can see where the clinic is located?"
+    },
+    {
+      "ms": 132384,
+      "speaker": "Agent",
+      "text": "Our clinic is called PivotPoint Orthopedics. The address is 1234 Recovery Way, Suite 200, Austin. Would you like to know more about our providers or services?"
+    },
+    {
+      "ms": 133044,
+      "speaker": "Patient",
+      "text": "Thanks. Do you have parking available for patients, or is it street parking?"
+    },
+    {
+      "ms": 148124,
+      "speaker": "Agent",
+      "text": "We have free patient parking available in the surface lot right in front of the building. No need for street parking. Anything else I can help with?"
+    },
+    {
+      "ms": 149084,
+      "speaker": "Patient",
+      "text": "Do you accept walk-ins, or do patients need an appointment?"
+    },
+    {
+      "ms": 166204,
+      "speaker": "Agent",
+      "text": "We recommend making an appointment to ensure you get seen promptly. Walk-ins are not guaranteed, but you can always call to check for same-day openings. Would you like help scheduling a visit?"
+    },
+    {
+      "ms": 166664,
+      "speaker": "Patient",
+      "text": "And you\u2019re open until what time on Fridays?"
+    },
+    {
+      "ms": 175504,
+      "speaker": "Agent",
+      "text": "We're open until 12 p.m. on Fridays."
+    },
+    {
+      "ms": 178104,
+      "speaker": "Patient",
+      "text": "Okay, so just to check, you\u2019ve got free patient parking, you\u2019re open until noon on Fridays, and new patients can schedule even though walk-ins aren\u2019t guaranteed. Is that all correct?"
+    },
+    {
+      "ms": 204564,
+      "speaker": "Agent",
+      "text": "Yes, that's all correct. Free patient parking, open until noon on Fridays, and new patients can schedule appointments. Walk-ins aren't guaranteed, but you can always call to check for openings. Would you like to book an appointment or have any other questions?"
+    },
+    {
+      "ms": 206544,
+      "speaker": "Patient",
+      "text": "Thanks for confirming. I think that covers what I needed for now. I\u2019ll think it over and call back if I decide to book. Thanks again, goodbye."
+    }
+  ]
+}

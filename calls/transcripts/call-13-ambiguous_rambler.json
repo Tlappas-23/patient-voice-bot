@@ -1,0 +1,82 @@
+{
+  "label": "call-13-ambiguous_rambler",
+  "scenario": "ambiguous_rambler",
+  "started_at": "2026-08-24T23:42:12.854665+00:00",
+  "entries": [
+    {
+      "ms": 13626,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "ms": 15946,
+      "speaker": "Patient",
+      "text": "Hi, yes, thanks. My daughter usually handles these things, but she\u2019s in Phoenix this week, so, um, I\u2019m calling about my heart medication refill."
+    },
+    {
+      "ms": 33686,
+      "speaker": "Agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with Sarah?"
+    },
+    {
+      "ms": 35626,
+      "speaker": "Patient",
+      "text": "Oh, no, this is Dorothy Kaminski. Sarah\u2019s my daughter\u2014she usually calls for me, but she\u2019s out of town."
+    },
+    {
+      "ms": 46966,
+      "speaker": "Agent",
+      "text": "Please provide your full name and date of birth."
+    },
+    {
+      "ms": 49566,
+      "speaker": "Patient",
+      "text": "Dorothy Kaminski, and my date of birth is October 2, 1947\u2014no wait, forty-eight, not forty-seven. Sorry, I always mix that up."
+    },
+    {
+      "ms": 71306,
+      "speaker": "Agent",
+      "text": "Just to confirm, your name is Dorothy Kaminski and your date of birth is October 2, 1948. Is that correct?"
+    },
+    {
+      "ms": 72646,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s right. Dorothy Kaminski, October second, nineteen forty-eight."
+    },
+    {
+      "ms": 84206,
+      "speaker": "Agent",
+      "text": "Could you please spell your first and last name for me?"
+    },
+    {
+      "ms": 86466,
+      "speaker": "Patient",
+      "text": "Sure. Dorothy is D O R O T H Y, and Kaminski is K A M I N S K I."
+    },
+    {
+      "ms": 113886,
+      "speaker": "Agent",
+      "text": "I have your phone number as 351-200-3805 and your date of birth as October 2, 1948. Is that correct?"
+    },
+    {
+      "ms": 114966,
+      "speaker": "Patient",
+      "text": "Yes, that looks correct. Thank you for confirming that."
+    },
+    {
+      "ms": 135446,
+      "speaker": "Agent",
+      "text": "I'm unable to find your record in our system right now. I'll connect you to our patient support team for help with your medication refill. Please stay on the line. Transferring you now. Thank you."
+    },
+    {
+      "ms": 139986,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 143726,
+      "speaker": "Patient",
+      "text": "Thanks for your help today\u2014I really appreciate it, and I\u2019ll let the next team take it from here."
+    }
+  ]
+}

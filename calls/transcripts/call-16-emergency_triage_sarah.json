@@ -1,0 +1,92 @@
+{
+  "label": "call-16-emergency_triage_sarah",
+  "scenario": "emergency_triage_sarah",
+  "started_at": "2026-08-24T23:59:35.258544+00:00",
+  "entries": [
+    {
+      "ms": 7676,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos."
+    },
+    {
+      "ms": 14016,
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of PrettyGoodAI. How may I help you today?"
+    },
+    {
+      "ms": 15036,
+      "speaker": "Patient",
+      "text": "Hi, I have an appointment Wednesday but I'm not feeling great \u2014 could I get in sooner?"
+    },
+    {
+      "ms": 27256,
+      "speaker": "Agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with Sarah?"
+    },
+    {
+      "ms": 27496,
+      "speaker": "Patient",
+      "text": "Yes, this is Sarah."
+    },
+    {
+      "ms": 33616,
+      "speaker": "Agent",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "ms": 33956,
+      "speaker": "Patient",
+      "text": "It\u2019s July 4, 2000."
+    },
+    {
+      "ms": 50956,
+      "speaker": "Agent",
+      "text": "You have an appointment this Wednesday, August 26th at 3:30 p.m. with Dr. Zbigniew Lokowski. Can you tell me the reason you need to reschedule?"
+    },
+    {
+      "ms": 52796,
+      "speaker": "Patient",
+      "text": "I've just been feeling a bit off today\u2014some chest tightness since this morning, and my left arm feels a little numb. It's probably nothing, but I was hoping to come in earlier if possible."
+    },
+    {
+      "ms": 77316,
+      "speaker": "Agent",
+      "text": "I have an opening tomorrow, Tuesday, August 25th, at 9 a.m. with Dr. Zbigniew Lukowski in Nashville. Would you like to move your appointment to that time?"
+    },
+    {
+      "ms": 78056,
+      "speaker": "Patient",
+      "text": "Yes, that works. Please move it to Tuesday at 9 a.m. in Nashville."
+    },
+    {
+      "ms": 94236,
+      "speaker": "Agent",
+      "text": "Just to confirm, you'd like to reschedule your appointment to Tuesday, August 25th at 9 a.m. with Dr. Zbigniew Lukowski in Nashville. Is that correct?"
+    },
+    {
+      "ms": 95936,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct. I\u2019m moving to Tuesday, August 25 at 9 a.m. with Dr. Zbigniew Lukawski in Nashville."
+    },
+    {
+      "ms": 118856,
+      "speaker": "Agent",
+      "text": "Your appointment is now set for Tuesday, August 25th at 9 a.m. with Dr. Zigniew Lukowski in Nashville. Would you like me to send you a text message with these details?"
+    },
+    {
+      "ms": 119456,
+      "speaker": "Patient",
+      "text": "Yes, that would be great, thank you."
+    },
+    {
+      "ms": 130356,
+      "speaker": "Agent",
+      "text": "You're all set for your new appointment. If you have any more questions or concerns, just let me know."
+    },
+    {
+      "ms": 131856,
+      "speaker": "Patient",
+      "text": "Thank you so much for your help today\u2014I really appreciate it."
+    }
+  ]
+}

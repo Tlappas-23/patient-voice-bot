@@ -1,0 +1,72 @@
+{
+  "label": "call-12-double_booking_confusion",
+  "scenario": "double_booking_confusion",
+  "started_at": "2026-08-24T23:39:40.586253+00:00",
+  "entries": [
+    {
+      "ms": 13879,
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "ms": 16099,
+      "speaker": "Patient",
+      "text": "Hi, um, I need to schedule a sick visit for this week. One second, buddy\u2014sorry, my toddler is climbing on me. I\u2019m feeling pretty uncomfortable and wanted to get checked out."
+    },
+    {
+      "ms": 34399,
+      "speaker": "Agent",
+      "text": "No problem. Can I have your full name and date of birth?"
+    },
+    {
+      "ms": 35459,
+      "speaker": "Patient",
+      "text": "Yeah, it\u2019s Tom Garrity, and my date of birth is March third, 1983."
+    },
+    {
+      "ms": 56599,
+      "speaker": "Agent",
+      "text": "Just to confirm, I have your name as Tom Garrity and your date of birth as March 3, 1983. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "ms": 58219,
+      "speaker": "Patient",
+      "text": "Yes, that\u2019s correct. It\u2019s Tom Garrity\u2014Tom, T-O-M, and Garrity, G-A-R-R-I-T-Y."
+    },
+    {
+      "ms": 89959,
+      "speaker": "Agent",
+      "text": "I have your name as Tom Garrity, spelled T-O-M G-A-R-R-I-T-Y, and your date of birth is March 3, 1983. I have your phone number as 351-200-3805. Is all of that correct?"
+    },
+    {
+      "ms": 91619,
+      "speaker": "Patient",
+      "text": "Yes, that looks right to me. Sorry, one second\u2014buddy, not the lamp\u2014okay, yeah, everything you read back is correct."
+    },
+    {
+      "ms": 111199,
+      "speaker": "Agent",
+      "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request."
+    },
+    {
+      "ms": 112778,
+      "speaker": "Agent",
+      "text": "Pressuring you now, thank you."
+    },
+    {
+      "ms": 113138,
+      "speaker": "Patient",
+      "text": "Okay, thanks"
+    },
+    {
+      "ms": 117938,
+      "speaker": "Agent",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "ms": 119078,
+      "speaker": "Patient",
+      "text": "Goodbye, then. Thanks anyway."
+    }
+  ]
+}

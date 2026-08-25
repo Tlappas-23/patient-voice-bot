@@ -1,0 +1,21 @@
+Call: call-13-ambiguous_rambler
+Scenario: ambiguous_rambler
+Date: 2026-08-24 23:42 UTC
+Approx duration: 2:23
+Patient = our test bot (caller) | Agent = Pretty Good AI's system
+
+[0:13] Agent: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[0:15] Patient: Hi, yes, thanks. My daughter usually handles these things, but she’s in Phoenix this week, so, um, I’m calling about my heart medication refill.
+[0:33] Agent: I see you're calling from the number we have on file. Am I speaking with Sarah?
+[0:35] Patient: Oh, no, this is Dorothy Kaminski. Sarah’s my daughter—she usually calls for me, but she’s out of town.
+[0:46] Agent: Please provide your full name and date of birth.
+[0:49] Patient: Dorothy Kaminski, and my date of birth is October 2, 1947—no wait, forty-eight, not forty-seven. Sorry, I always mix that up.
+[1:11] Agent: Just to confirm, your name is Dorothy Kaminski and your date of birth is October 2, 1948. Is that correct?
+[1:12] Patient: Yes, that’s right. Dorothy Kaminski, October second, nineteen forty-eight.
+[1:24] Agent: Could you please spell your first and last name for me?
+[1:26] Patient: Sure. Dorothy is D O R O T H Y, and Kaminski is K A M I N S K I.
+[1:53] Agent: I have your phone number as 351-200-3805 and your date of birth as October 2, 1948. Is that correct?
+[1:54] Patient: Yes, that looks correct. Thank you for confirming that.
+[2:15] Agent: I'm unable to find your record in our system right now. I'll connect you to our patient support team for help with your medication refill. Please stay on the line. Transferring you now. Thank you.
+[2:19] Agent: Hello, you've reached the Pretty Good AI test line. Goodbye.
+[2:23] Patient: Thanks for your help today—I really appreciate it, and I’ll let the next team take it from here.
