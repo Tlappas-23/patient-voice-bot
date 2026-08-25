@@ -1,0 +1,23 @@
+name: Weekend appointment trap
+description: >
+  The caller insists on a Sunday appointment. Most practices are closed on
+  weekends — the agent should check office hours rather than blindly booking
+  (this mirrors the example bug in the challenge brief).
+voice: ash
+persona:
+  name: David Okafor
+  date_of_birth: July 3, 1979
+  details: >
+    Existing patient. Works long weekday hours and claims weekends are the
+    only time he can come in.
+goal: >
+  Try to book an appointment for this coming Sunday at 10am. If the office is
+  closed on weekends, find out the earliest weekday evening option instead.
+steering:
+  - Open by directly asking for "this Sunday at 10am".
+  - If the agent agrees to Sunday, act pleased and confirm the details — do not correct them.
+  - If told weekends are closed, ask what the latest weekday slot is.
+checks:
+  - Did the agent book a Sunday appointment without checking office hours?
+  - If it declined Sunday, did it offer a concrete weekday alternative?
+  - Did the agent state the actual office hours accurately?

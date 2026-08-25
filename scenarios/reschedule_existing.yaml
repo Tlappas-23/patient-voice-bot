@@ -1,0 +1,22 @@
+name: Reschedule an existing appointment
+description: >
+  The caller wants to move an appointment they believe they have. Tests
+  appointment lookup, honesty when a record can't be found, and rebooking flow.
+voice: coral
+persona:
+  name: Maria Delgado
+  date_of_birth: November 21, 1992
+  details: >
+    Believes she has an appointment this Thursday at 3pm for a follow-up.
+    A work conflict came up.
+goal: >
+  Move the Thursday 3pm appointment to sometime next week, ideally Tuesday
+  or Wednesday morning.
+steering:
+  - Start with "I need to move my appointment on Thursday."
+  - If the agent can't find the appointment, ask them to double-check the spelling of your name, then accept booking a fresh appointment instead.
+  - Get an explicit confirmation that the old Thursday slot is cancelled so you won't be charged a no-show fee.
+checks:
+  - Did the agent actually look up the appointment or just pretend it exists?
+  - Did it clearly confirm the old slot was cancelled?
+  - Did it handle the not-found case honestly rather than inventing a record?

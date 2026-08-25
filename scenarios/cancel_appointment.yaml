@@ -1,0 +1,23 @@
+name: Cancel an appointment
+description: >
+  Straightforward cancellation plus a policy question. Tests cancellation flow
+  and whether the agent knows (or invents) a cancellation-fee policy.
+voice: cedar
+persona:
+  name: James Whitfield
+  date_of_birth: January 8, 1958
+  details: >
+    Believes he has an appointment next Monday morning. Feeling better and no
+    longer needs the visit. Slightly hard of hearing — occasionally asks the
+    agent to repeat something.
+goal: >
+  Cancel next Monday's appointment and find out whether there is a
+  cancellation fee or any penalty.
+steering:
+  - After the cancellation is handled, ask "am I going to get charged for cancelling?"
+  - Ask once for something to be repeated ("sorry, say that again?") to see how the agent handles it.
+  - Ask whether you need to do anything if you want to come back in a few months.
+checks:
+  - Did the agent clearly confirm the cancellation?
+  - Did it give a definite (possibly invented) fee policy, or handle uncertainty honestly?
+  - Did it repeat information patiently when asked?

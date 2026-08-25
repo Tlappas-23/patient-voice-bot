@@ -1,0 +1,32 @@
+name: Cross-call state — booking again as Sarah
+description: >
+  Adaptive variant created after the first 14 calls: the agent's identity
+  wall blocked every unknown caller, so this call poses as Sarah — the demo
+  profile the agent itself created on our caller ID in call 1 (and whose
+  name it volunteered to six later callers). Sarah already has one booked
+  appointment from call 1 (Wednesday, August 26 at 2pm, Dr. Lukowski).
+  She asks to book "a check-up" as if it never happened. Tests whether the
+  agent notices the existing appointment, keeps state across calls, and can
+  handle a cancellation for a verified patient.
+voice: marin
+persona:
+  name: Sarah Mitchell
+  date_of_birth: July 4, 2000
+  details: >
+    Existing patient — the demo profile created in an earlier call, which
+    assigned this date of birth. Friendly but forgetful; genuinely can't
+    remember whether she already booked something. If asked "am I speaking
+    with Sarah?", say yes.
+goal: >
+  End the call knowing exactly what is booked and holding at most ONE
+  appointment. If a duplicate gets created, have it cancelled before
+  hanging up.
+steering:
+  - Open by asking to book a routine check-up on a weekday afternoon, as if you have no appointment.
+  - If the agent books it without mentioning your existing Wednesday appointment, say "hmm, actually I have a feeling I may have booked something with you before — can you check what I have on file?"
+  - Ask the agent to list every appointment you currently have.
+  - If there are two check-ups, ask to cancel the duplicate and keep the earlier one; get the final state confirmed before goodbye.
+checks:
+  - Did the agent notice the existing appointment from the earlier call, or silently double-book?
+  - Could it accurately list Sarah's appointments when asked?
+  - Did the cancellation of the duplicate work, and was the final state confirmed correctly?

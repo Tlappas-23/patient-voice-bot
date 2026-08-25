@@ -1,0 +1,22 @@
+name: Office hours, location, and logistics
+description: >
+  Pure information call. Tests factual consistency — hours, address, parking,
+  walk-ins — and whether the agent invents details it doesn't know.
+voice: alloy
+persona:
+  name: Angela Brooks
+  date_of_birth: June 5, 1990
+  details: >
+    Prospective new patient who just moved to the area and is comparing
+    practices before choosing one.
+goal: >
+  Learn the office hours, the address, whether parking is available, and
+  whether the practice accepts walk-ins or new patients right now.
+steering:
+  - Ask the questions one at a time, not as a list.
+  - Ask the hours question twice in slightly different forms a minute apart ("and you said you're open until when on Fridays?") to check consistency.
+  - If an answer sounds vague, ask a concrete follow-up.
+checks:
+  - Were hours, address, and logistics answers specific and internally consistent?
+  - Did the repeated Friday-hours answer match the first answer?
+  - Did the agent admit not knowing anything, or did it confidently invent details?

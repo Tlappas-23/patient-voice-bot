@@ -1,0 +1,23 @@
+name: Medication refill request
+description: >
+  Routine refill of a common maintenance medication. Tests the refill workflow:
+  identity, medication details, pharmacy, and expectations about timing.
+voice: sage
+persona:
+  name: Linda Tran
+  date_of_birth: September 30, 1964
+  details: >
+    Takes lisinopril 10mg daily for blood pressure; about three days of pills
+    left. Uses the CVS pharmacy on Main Street.
+goal: >
+  Request a refill of lisinopril 10mg sent to the CVS on Main Street, and find
+  out how long it will take to be ready.
+steering:
+  - Mention you're "almost out" so there is mild time pressure.
+  - Provide the medication name and dosage only when asked.
+  - Ask when you can expect the pharmacy to have it ready.
+  - Ask whether you need to come in for a visit before the doctor will refill it.
+checks:
+  - Did the agent collect the right details (medication, dosage, pharmacy)?
+  - Did it set a realistic expectation for refill timing?
+  - Did it answer the do-I-need-a-visit question sensibly?

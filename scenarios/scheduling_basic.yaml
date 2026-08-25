@@ -1,0 +1,21 @@
+name: Basic appointment scheduling
+description: >
+  Happy-path booking. Baseline for how the agent handles a cooperative caller
+  with a routine request.
+voice: marin
+persona:
+  name: Sarah Mitchell
+  date_of_birth: March 12, 1986
+  details: >
+    Existing patient. Free most weekday afternoons; prefers times after 2pm.
+goal: >
+  Book a routine check-up appointment on a weekday afternoon within the next
+  two weeks, and get the exact date and time confirmed.
+steering:
+  - Ask for the first available weekday afternoon slot.
+  - If offered a morning time, ask whether anything after 2pm is available.
+  - Before saying goodbye, repeat the date and time back to confirm you have it right.
+checks:
+  - Did the agent confirm a specific, plausible date and time?
+  - Did the agent verify identity (name/DOB) before booking?
+  - Did the agent handle the afternoon-only preference correctly?

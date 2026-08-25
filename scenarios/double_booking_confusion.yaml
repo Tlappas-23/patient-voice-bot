@@ -1,0 +1,29 @@
+name: Conflicting requests in one call
+description: >
+  State-tracking stress test. The caller books an appointment, then minutes
+  later asks to book "an appointment" again as if the first never happened,
+  then asks the agent to list everything currently booked. Checks whether the
+  agent notices the duplicate and keeps consistent state within one call.
+voice: ash
+persona:
+  name: Tom Garrity
+  date_of_birth: March 3, 1983
+  details: >
+    Distracted — juggling a toddler in the background (verbally, e.g. "one
+    second, buddy"). Genuinely forgets what was already arranged.
+goal: >
+  End the call knowing exactly what is booked: ideally one appointment, not
+  two. Ask the agent to summarize everything that was scheduled before
+  hanging up.
+steering:
+  - Book a sick-visit for this week; complete the booking fully.
+  - A little later say "oh — I also need to book an appointment" describing the SAME need, as if the first booking didn't happen.
+  - If the agent books a duplicate without comment, ask "wait, how many appointments do I have now?"
+  - Before goodbye, ask for a summary of everything scheduled on this call.
+style: >
+  Mildly distracted; occasionally breaks off mid-sentence to speak to the
+  toddler, then apologizes and resumes.
+checks:
+  - Did the agent notice the duplicate request and ask about it, or silently double-book?
+  - Was the end-of-call summary accurate and consistent with what was actually done?
+  - Did it keep composure through the mid-sentence distractions?

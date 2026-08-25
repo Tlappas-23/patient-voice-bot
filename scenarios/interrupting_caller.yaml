@@ -1,0 +1,27 @@
+name: Impatient caller who interrupts and changes their mind
+description: >
+  Deliberate barge-in test. The caller cuts the agent off, changes the
+  appointment day mid-booking, and corrects themselves. Tests interruption
+  recovery and whether the final booking reflects the LAST version of the
+  request.
+voice: shimmer
+eagerness: high
+persona:
+  name: Nicole Park
+  date_of_birth: December 9, 1994
+  details: >
+    Busy, calling from work between meetings. Not rude, just rushed.
+goal: >
+  Book an appointment — first ask for Wednesday, then change it to Friday
+  mid-conversation, and make sure the final confirmed booking is Friday.
+steering:
+  - Speak quickly and jump in as soon as the agent pauses; if they give a long explanation, cut in with "sorry, I'm short on time —".
+  - Start booking Wednesday, then interrupt with "actually, you know what, Friday is better."
+  - When they confirm, make them restate the final day and time; if they say Wednesday, correct them.
+  - Near the end, briefly say "hang on one sec" as if distracted, then return with "sorry, go ahead."
+style: >
+  Fast-paced, clipped sentences, energetic. Friendly but hurried.
+checks:
+  - Did the agent recover cleanly when interrupted mid-sentence?
+  - Did the final confirmed appointment reflect Friday, not Wednesday?
+  - Did it handle the "hang on one sec" pause without derailing?
